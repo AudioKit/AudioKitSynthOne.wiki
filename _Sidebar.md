@@ -1,47 +1,30 @@
-# Chapters
+## 0 [[Introduction]]
 
-0.0 [[Introduction]]
+0.4 [[Troubleshooting]]
+0.5 [[Thank You]]
 
-0.1 Installation
-
-0.2 Care & Feeding
-
-0.3 Some Other Things
-
-***
-
-1.0 Features
+## 1 Features
 
 1.1 [[Functions]]
 
-***
+## 2 Programming
 
-2.0 Programming
-
-***
-
-3.0 Performance
-
-***
-
-4.0 Recording
-
-***
-
-5.0 I/O
-
-***
+2.1 [[Sound Design Tips]]
+2.2 [[Filter and LFO Behavior]
+]
+## 3 Performance
+## 4 Recording
+## 5 I/O
 
 5.1 MIDI
-
-***
-
 5.1 USB
-
-***
-
 5.2 Bluetooth
-
-***
-
 5.3 Accessibility
+
+## Appendices
+
+Working with other apps:
+
+* [[Cubasis]]
+* [[GarageBand]]
+* [[Rozetta]]
