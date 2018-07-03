@@ -1,1 +1,1 @@
-Welcome to the AudioKitSynthOne wiki!
+![AudioKit Synth One](https://github.com/DamonLaw/testwiki/blob/master/IMG_0008.PNG)
