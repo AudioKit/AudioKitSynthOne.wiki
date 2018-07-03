@@ -1,16 +1,16 @@
 This section details all the functions available in AKSO, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
 
 # Main
-![AKSO Section: Main](https://github.com/DamonLaw/testwiki/blob/master/AKSO-Sections-000-001-Main.jpg)
+![AKSO Section: Main](images/mainPanel.jpg)
 This section contains the most commonly used elements of AKSO. These could also be referred to as the "Performance Characteristics" of an AKSO patch. When playing AKSO, these controls can radically effect the overall character of the sound patch being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
-<img src="https://github.com/DamonLaw/testwiki/blob/master/AKSO-Sections-000-003-Main.png" height="300">
+<img src="images/dco1.png)" height="300">
 
 **DCO 1** _(Digitally Controlled Oscillator No. 1)_
 * **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls semitone frequency value.
 
-<img src="https://github.com/DamonLaw/testwiki/blob/master/AKSO-Sections-000-002-Main.png" height="300">
+<img src="images/dco2.png)" height="300">
 
 **DCO 2** _(Digitally Controlled Oscillator No. 2)_
 * **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
@@ -62,7 +62,7 @@ This section contains the most commonly used elements of AKSO. These could also 
 --
 
 # Master Volume
-![AKSO Master Level](https://github.com/DamonLaw/testwiki/blob/master/AKSO-000-001.jpg)
+![AKSO Master Level](images/masterVolume.jpg)
 
 This knob controls the master volume of a patch.
 
