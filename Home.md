@@ -1,1 +1,1 @@
-![AudioKit Synth One](/images/home.png)
+![AudioKit Synth One](images/home.png)
