@@ -26,8 +26,10 @@
 
 5.3 Accessibility
 
-
 ## Appendices
+
+FAQ:
+* [[Frequently Asked Questions]]
 
 Working with other apps:
 
