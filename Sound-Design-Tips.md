@@ -1,5 +1,7 @@
 AKS1 Sound Designer Brice Beasley shared these tips for creating your own sounds:
 
+***
+
 **Experiment** with the extreme ends of the BPM range (1 - 200).
 
 **For a pure sine wave** use the FM Oscillator with no modulation. You could also achieve a pure sine wave by lowpass filtering a triangle wave (DCO), but that commits the entire patch to being lowpass filtered. Using the FM Oscillator will allow the filter to remain open for additional harmonics via the DCOs, sub or noise oscillators while maintaining the pure sine.
