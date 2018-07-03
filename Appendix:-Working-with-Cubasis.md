@@ -8,6 +8,6 @@ https://youtu.be/C0aI5dhdLnQ
 Currently, the arps & sequences with Cubasis and AKS1 do not automatically sync. 
 
 **Here are some tips:**
-1. Go to AKS1 and set the tempo to be the same 
+1. Go to AKS1 and set the tempo to be the same tempo as your Cubasis project
 2. Freeze the track in Cubasis
 3. Nudge the waveforms to be in time
