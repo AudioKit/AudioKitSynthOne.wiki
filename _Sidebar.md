@@ -18,12 +18,9 @@
 * Accessibility
 
 ## Appendices
-
-[[About AudioKit Synth One]]
-
-[[Troubleshooting]]
-
-[[Frequently Asked Questions]]
+* [[About AudioKit Synth One]]
+* [[Troubleshooting]]
+* [[Frequently Asked Questions]]
 
 Working with Other Apps:
 * [[Cubasis]]
