@@ -37,4 +37,4 @@ Working with other apps:
 * [[Rozetta]]
 
 About:
-* [[Contributors]]
+* [[AudioKit Synth One]]
