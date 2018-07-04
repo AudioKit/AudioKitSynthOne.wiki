@@ -1,3 +1,7 @@
+<a href="https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8"><img src="https://linkmaker.itunes.apple.com/assets/shared/badges/en-us/appstore-lrg.svg"></img>
+
+AudioKit Synth One Synthesizer - AudioKit Pro</a>
+
 <a href="https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8" style="display:inline-block;overflow:hidden;background:url(https://linkmaker.itunes.apple.com/assets/shared/badges/en-us/appstore-lrg.svg) no-repeat;width:135px;height:40px;background-size:contain;"></a>
 
 The first completely free, open-source, full-featured, professional iOS synthesizer app in history. Everyone working on this app volunteered their time to create this awesome app.
