@@ -2,17 +2,15 @@ AudioKit Synth One offers multiple sliding views in order to adjust/program the 
 
 First things first. When you open AudioKit Synth One for the first time, it will load a patch, and you can start playing right away with the onscreen piano keyboard. 
 
-The second thing you may want to do is explore the various sounds that come with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds, and also tagged by Categories that describe a sounds characteristics such as: Arp/Seq, Ploy, Pad, Lead, Bass, Pluck, etc.
+The second thing you may want to do is explore the various sounds that come with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds, and also tagged by Categories that describe a sounds characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
 
 **Changing Sounds**
 
 **_/// Insert image of top nav bar with patch name highlighted ///_**
 
-Tap on the Patch (Preset?) name. This opens up Patch Navigator view. Tap it again to close the view.
+At the top center of the screen is a Preset name, for example: **0: Synthwave 1974**. The Preset name is surrounded by ◀︎ left and right ▶︎ arrows. You can tap on an arrow to "scroll" through/change Presets quickly, or you can tap on the Preset name to open up the Sound Navigation view. To close this view, tap the Preset name (at the top of the screen) again.
 
-You can scroll up and down in the patch list and tap on any patch name to load that preset.
-On the left of this section is the Bank/Category Navigator. Use this to filter patches by bank name, category, sound type, or show all the patches in the Patch Selector
-
+When the Sound Navigation view is open, you can scroll up and down in the center Preset list and tap on a name to load that Preset. To the left of this section is the Bank/Category list. Use this to filter patches by bank name, category, or tap **All** to access all of the patches in AKS1.
 
 # Main
 ![AKSO Section: Main](images/mainPanel.jpg)
@@ -74,7 +72,7 @@ This section contains the most commonly used elements of Synth One. These could 
 
 
 --
-<a name="master_volume"></a>
+<a id="master_volume"></a>
 ## Master Volume
 ![AKSO Master Level](images/masterVolume.jpg)
 
