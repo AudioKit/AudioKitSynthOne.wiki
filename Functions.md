@@ -4,13 +4,13 @@ This section details all the functions available in Synth One, firstly by provid
 ![AKSO Section: Main](images/mainPanel.jpg)
 This section contains the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One patch. When playing Synth One, these controls can radically effect the overall character of the sound patch being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
-<img src="images/dco1.png)" height="300">
+<img src="images/dco1.png" height="300">
 
 **DCO 1** _(Digitally Controlled Oscillator No. 1)_
 * **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls semitone frequency value.
 
-<img src="images/dco2.png)" height="300">
+<img src="images/dco2.png" height="300">
 
 **DCO 2** _(Digitally Controlled Oscillator No. 2)_
 * **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
