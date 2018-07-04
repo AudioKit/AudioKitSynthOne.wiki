@@ -23,10 +23,9 @@
 
 [[Troubleshooting]]
 
-FAQ:
-* [[Frequently Asked Questions]]
+[[Frequently Asked Questions]]
 
-Working with other apps:
+App Integration
 * [[Cubasis]]
 * [[GarageBand]]
 * [[Rozetta]]
