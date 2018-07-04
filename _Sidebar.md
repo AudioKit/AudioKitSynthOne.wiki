@@ -36,5 +36,5 @@ Working with other apps:
 * [[GarageBand]]
 * [[Rozetta]]
 
-Thanks:
+About:
 * [[Contributors]]
