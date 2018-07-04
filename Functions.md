@@ -11,9 +11,9 @@ At the top center of the screen is a Preset name, for example: **0: Synthwave 19
 
 When the Preset Navigation view is open, you can scroll up and down in the central list of Presets and tap on a name to load it. You can also Favorite, Edit, Duplicate, or Share each individual Preset. **/// Talk about Deleting Presets later in the drill-down, so we're not giving newbies the opportunity to accidentally delete Presets right away ///**
 
-To the left of the Preset list is the Bank/Category list — navigate this list and use it to filter patches by Bank name, Category, or just tap **All** to show every patch available to AKS1. The + button here allows you to create your own custom Banks for organizing Presets however you like. 
+To the left of the Preset list is the Bank/Category list — navigate this list and use it to filter Presetes by Bank name, Category, or just tap **All** to show every Preset available to AKS1. The + button here allows you to create your own custom Banks for organizing Presets however you like. 
 
-To the right of the Bank/Category and Preset lists is the Patch Detail section, showing Category, Information, and Functions. Here there is additional information about the patch, such as who created it, and functions 
+To the right of the Bank/Category and Preset lists is the Preset Detail section, showing Category, Information, and Functions. Here there is additional information about the Preset, such as who created it, and functions 
 
 --
 
@@ -22,22 +22,22 @@ To the right of the Bank/Category and Preset lists is the Patch Detail section, 
 --
 # Main
 ![AKSO Section: Main](images/mainPanel.jpg)
-This section contains the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One patch. When playing Synth One, these controls can radically effect the overall character of the sound patch being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
+This section contains the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One Preset. When playing Synth One, these controls can radically effect the overall character of the sound Preset being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
 <img src="images/dco1.png" height="300">
 
 **DCO 1** _(Digitally Controlled Oscillator No. 1)_
-* **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
+* **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls semitone frequency value.
 
 <img src="images/dco2.png" height="300">
 
 **DCO 2** _(Digitally Controlled Oscillator No. 2)_
-* **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
+* **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls semitone frequency value.
 * **Detune control dial**: Controls the detune value.
 
-[**Master Volume**](#master_volume) control dial: Controls the main output level of the current performance patch.
+[**Master Volume**](#master_volume) control dial: Controls the main output level of the current performance Preset.
 
 **Waveform Animation Window**: Displays an animated waveform of the note(s) being triggered.
 
@@ -72,7 +72,7 @@ This section contains the most commonly used elements of Synth One. These could 
 * Amp
 
 **Global**
-* **Widen**: Acoustically spreads the stereo effect of the current performance patch.
+* **Widen**: Acoustically spreads the stereo effect of the current performance Preset.
 * **Arp/Seq**: On/off control for the note sequencer/arpeggiator.
 * **BPM** (Beats Per Minute): Current tempo for the sequence/arpeggiator (tap on the box to set tempo?)
 * **Down Arrow**: Slows the tempo of the sequencer/arpeggiator down.
@@ -84,16 +84,16 @@ This section contains the most commonly used elements of Synth One. These could 
 ## Master Volume
 ![AKSO Master Level](images/masterVolume.jpg)
 
-This knob controls the master volume of a patch.
+This knob controls the master volume of a Preset.
 
-Slide up ⬆️ to increase the level (loudness) of a patch.
+Slide up ⬆️ to increase the level (loudness) of a Preset.
 
-Slide down ⬇️ to decrease the level (loudness) of a patch.
+Slide down ⬇️ to decrease the level (loudness) of a Preset.
 
 
 
 --
 
 PAGE NOTES:
-* Typically sounds on a synth are referred to as a "Patch" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'patch/patches/etc' and replace with 'preset/presets/etc'
+* Typically sounds on a synth are referred to as a "Preset" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'Preset/Presetes/etc' and replace with 'preset/presets/etc'
 * This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
