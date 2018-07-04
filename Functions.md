@@ -1,8 +1,10 @@
 This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
 
-AKS1 has multiple views and each sound patch has a ton of parameters than can be adjusted. There are so many settings for each patch, that we simply couldn't put them all on a single screen.
+_**/// Note: Typically sounds on a synth are referred to as a "Patch" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'patch/patches/etc' and replace with 'preset/presets/etc'**_
 
-When AKS1 launches for the first time, it will load a sound/patch/preset, and you can start playing it right away on the onscreen keyboard. The first thing you might want to do is explore the various sounds that come with the synth. 
+AKS1 has multiple views and every sound has a ton of parameters than can be adjusted. There are so many settings for each patch, that we simply couldn't put them all on a single screen.
+
+When AKS1 launches for the first time, it will load a patch, and you can start playing it right away on the onscreen keyboard. The first thing you might want to do is explore the various sounds that come with the synth. 
 
 **Changing Sounds**
 
