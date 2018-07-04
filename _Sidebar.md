@@ -27,5 +27,7 @@ Working with Other Apps:
 * [[GarageBand]]
 * [[Rozetta]]
 
+## Get Involved
+[AudioKit Synth One (GitHub)](https://github.com/AudioKit/AudioKitSynthOne)
 ## Downloads
 [AudioKit Synth One (iTunes)](https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8)
