@@ -6,7 +6,7 @@ How can you help? Please share with your friends and leave a nice review in the 
 
 We're all volunteers. We're dozens of developers, sound designers, and music lovers across the globe who want to give back to the music-making community. We hope you enjoy it!
 
-### Project Founders
+## Project Founders
 Matthew Fecher
 
 Marcus Hobbs
