@@ -1,9 +1,11 @@
-**MIDI Lags**
+**Performance Issues**
 
-MIDI lags can sometimes be cured by the following:
-* Close out all other apps on the iPad to prevent latency
-* Restart AKS1
+From time to time, the responsiveness of AudioKit Synth One can become sluggish. Though we have done everything in our power to make the app as efficient as possible, it is a demanding app on your hardware. We recommend you take the following steps in order to improve the performance of the app if you are suffering performance issues:
 
-If the above doesn't work:
-* Reconnect your external devices
-* Restart your iPad
+* Quit all other running apps on your iPad: Double-tap on your iPads home button to see the apps, and swipe up on each app in order to quit that app.
+* Quit AKS1 and relaunch it.
+* If you have any external devices (MIDI, USB, or other connected devices):
+  - Unplug and reconnect each device.
+  - Restart each external devices.
+* Restart your iPad by holding the power button down until the iPad shuts down, and press it again to restart it.
+* Lastly, consider upgrading your iPad to a newer model (this is definitely a last resort!)
