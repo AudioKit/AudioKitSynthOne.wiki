@@ -2,7 +2,7 @@
 
 From time to time, the responsiveness of AudioKit Synth One can become sluggish. Though we have done everything in our power to make the app as efficient as possible, it is a demanding app on your hardware. We recommend you take the following steps in order to improve the performance of the app if you are suffering performance issues:
 
-* Quit all other running apps on your iPad: Double-tap on your iPads home button to see the apps, and swipe up on each app in order to quit that app.
+* Quit all other running apps on your iPad: Double-tap on your iPad home button to show the currently running apps, and swipe up on each app in order to quit that app.
 * Quit AKS1 and relaunch it.
 * If you have any external devices (MIDI, USB, or other connected devices):
   - Unplug and reconnect each device.
