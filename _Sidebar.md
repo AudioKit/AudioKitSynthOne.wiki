@@ -1,6 +1,6 @@
 ## [[Introduction]]
 * Synthesizer Basics
-* [Share the Love](Thank-You)
+* [Sharing is Caring](Thank-You)
 
 ## [[Features]]
 * [[Functions]]
