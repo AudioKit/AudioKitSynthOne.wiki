@@ -1,4 +1,6 @@
-**First things first**: When you open AudioKit Synth One for the first time, it will load a sound Preset, and you can start playing right away with the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
+## First things first
+
+When you open AudioKit Synth One for the first time, it will load a sound Preset, and you can start playing right away with the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
 
 The second thing you may want to do is explore the various sounds included with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds. Presets are also Categorized by characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
 
