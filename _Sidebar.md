@@ -27,7 +27,7 @@ Working with Other Apps:
 * [[Cubasis]]
 * [[GarageBand]]
 * [[Logic Pro X]]
-* [[Propellerheads Reason]]
+* [[Reason]]
 * [[Rozetta]]
 
 ## Get Involved
