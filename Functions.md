@@ -1,17 +1,26 @@
-AudioKit Synth One offers multiple sliding views in order to adjust/program the sound presets. Every preset has a ton of parameters than can be adjusted. There are so many parameter settings for each preset, that we simply couldn't put them all on a single screen. In this section, we will cover the basics, and then later we will dive deeper into the details of each parameter.
+AudioKit Synth One offers multiple sliding views in order to fully customize a sound Preset. Every Preset has dozens of parameters which can be adjusted. There are so many settings for each Preset that they simply wouldn't all fit on a single screen.  In this section, we will cover each of the parameter views available in AKS1, and then later we will dive deeper into the finer details of each one.
 
-First things first. When you open AudioKit Synth One for the first time, it will load a patch, and you can start playing right away with the onscreen piano keyboard. 
+First things first: When you open AudioKit Synth One for the first time, it will load a sound Preset, and you can start playing right away with the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
 
-The second thing you may want to do is explore the various sounds that come with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds, and also tagged by Categories that describe a sounds characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
+The second thing you may want to do is explore the various sounds that come with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds. Presets are also Categorized by characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
 
-**Changing Sounds**
+**Exploring Sounds, Navigating Presets**
 
-**_/// Insert image of top nav bar with patch name highlighted ///_**
+**_/// Insert image of top nav bar with Preset name highlighted ///_**
 
-At the top center of the screen is a Preset name, for example: **0: Synthwave 1974**. The Preset name is surrounded by ◀︎ left and right ▶︎ arrows. You can tap on an arrow to "scroll" through/change Presets quickly, or you can tap on the Preset name to open up the Sound Navigation view. To close this view, tap the Preset name (at the top of the screen) again.
+At the top center of the screen is a Preset name, for example: **0: Synthwave 1974**. The Preset name is surrounded by ◀︎ left and right ▶︎ arrows. You can tap the arrows to quickly navigate through Presets, or you can tap on the Preset name to open up the Preset Navigation view. To close this view, tap the Preset name (at the top of the screen, not in the list) again.
 
-When the Sound Navigation view is open, you can scroll up and down in the center Preset list and tap on a name to load that Preset. To the left of this section is the Bank/Category list. Use this to filter patches by bank name, category, or tap **All** to access all of the patches in AKS1.
+When the Preset Navigation view is open, you can scroll up and down in the central list of Presets and tap on a name to load it. You can also Favorite, Edit, Duplicate, or Share each individual Preset. **/// Talk about Deleting Presets later in the drill-down, so we're not giving newbies the opportunity to accidentally delete Presets right away ///**
 
+To the left of the Preset list is the Bank/Category list — navigate this list and use it to filter patches by Bank name, Category, or just tap **All** to show every patch available to AKS1. The + button here allows you to create your own custom Banks for organizing Presets however you like. 
+
+To the right of the Bank/Category and Preset lists is the Patch Detail section, showing Category, Information, and Functions. Here there is additional information about the patch, such as who created it, and functions 
+
+--
+
+--
+
+--
 # Main
 ![AKSO Section: Main](images/mainPanel.jpg)
 This section contains the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One patch. When playing Synth One, these controls can radically effect the overall character of the sound patch being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
