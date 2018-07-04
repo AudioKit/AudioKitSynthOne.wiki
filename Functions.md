@@ -1,9 +1,8 @@
-AudioKit Synth One offers multiple sliding views in order to fully customize a sound Preset. Every Preset has dozens of parameters which can be adjusted. There are so many settings for each Preset that they simply wouldn't all fit on a single screen.  In this section, we will cover each of the parameter views available in AKS1, and then later we will dive deeper into the finer details of each one.
-
-First things first: When you open AudioKit Synth One for the first time, it will load a sound Preset, and you can start playing right away with the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
+**First things first**: When you open AudioKit Synth One for the first time, it will load a sound Preset, and you can start playing right away with the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
 
 The second thing you may want to do is explore the various sounds that come with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds. Presets are also Categorized by characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
 
+AudioKit Synth One offers multiple sliding views in order to fully customize a sound Preset. Every Preset has dozens of parameters which can be adjusted. There are so many settings for each Preset that they simply wouldn't all fit on a single screen.  In this section, we will cover each of the parameter views available in AKS1, and then later we will dive deeper into the finer details of each one.
 ## Exploring Sounds, Navigating Presets
 
 **_/// Insert image of top nav bar with Preset name highlighted ///_**
