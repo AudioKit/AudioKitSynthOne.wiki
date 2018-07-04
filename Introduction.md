@@ -5,7 +5,7 @@ Thank you for installing AudioKit Synth One (AKS1). This innovative synthesizer 
 
 _https://en.wikipedia.org/wiki/Synthesizer_
 
-# Recommendations
+## Recommendations
 
 AKSO works best on the latest Apple iPads, but typically experience performance issues on anything older than 3rd generation iPads.
 
