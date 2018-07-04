@@ -1,5 +1,19 @@
 This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
 
+AKS1 has multiple views and each sound patch has a ton of parameters than can be adjusted. There are so many settings for each patch, that we simply couldn't put them all on a single screen.
+
+When AKS1 launches for the first time, it will load a sound/patch/preset, and you can start playing it right away on the onscreen keyboard. The first thing you might want to do is explore the various sounds that come with the synth. 
+
+**Changing Sounds**
+
+/// Insert image of top nav bar with patch name highlighted ///
+
+Tap on the Patch (Preset?) name. This opens up Patch Navigator view. Tap it again to close the view.
+
+You can scroll up and down in the patch list and tap on any patch name to load that preset.
+On the left of this section is the Bank/Category Navigator. Use this to filter patches by bank name, category, sound type, or show all the patches in the Patch Selector
+
+
 # Main
 ![AKSO Section: Main](images/mainPanel.jpg)
 This section contains the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One patch. When playing Synth One, these controls can radically effect the overall character of the sound patch being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
