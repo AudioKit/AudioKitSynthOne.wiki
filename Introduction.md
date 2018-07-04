@@ -10,4 +10,4 @@ _https://en.wikipedia.org/wiki/Synthesizer_
 
 AKSO works best on the latest Apple iPads, but typically experience performance issues on anything older than 3rd generation iPads.
 
-Though you can play on the onscreen piano, AKSO performs best when used with and external controller such as the KORG microKEY Air (not an endorsement).
+Though you can play on the onscreen piano, AKSO performs best when used with an external controller such as the KORG microKEY Air (not an endorsement).
