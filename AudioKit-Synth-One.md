@@ -2,9 +2,9 @@ The first completely free, open-source, full-featured, professional iOS synthesi
 
 If you haven't done so already, please download the app and start twiddling knobs!
 
-<a href="https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8"><img src="https://linkmaker.itunes.apple.com/assets/shared/badges/en-us/appstore-lrg.svg"></img>
+<div align="center"<a href="https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8"><img src="https://linkmaker.itunes.apple.com/assets/shared/badges/en-us/appstore-lrg.svg"></img>
 
-[AudioKit Synth One Synthesizer - AudioKit Pro</a>](https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8)
+[AudioKit Synth One Synthesizer - AudioKit Pro</a>](https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8)</div>
 
 How can you help? Please share with your friends and leave a nice review in the app store.
 
