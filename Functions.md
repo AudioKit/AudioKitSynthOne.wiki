@@ -15,7 +15,7 @@ When the Preset Navigation view is open, you can scroll up and down in the centr
 
 To the left of the Preset list is the Bank/Category list — navigate this list and use it to filter Presets by Bank name, Category, or just tap **All** to show every Preset available to AKS1. The + button here allows you to create your own custom Banks for organizing Presets however you like. 
 
-To the right of the Bank/Category and Preset lists is the Preset Detail section, showing Category, Information, and Functions. Here there is additional information about the Preset, such as who created it, and functions 
+To the right of the Bank/Category and Preset lists is the Preset Detail section, showing Category and Preset Functions. Additional information about the Preset is also shown here, such as performance notes, or who created the Preset.
 
 --
 
