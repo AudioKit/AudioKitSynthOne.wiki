@@ -1,8 +1,4 @@
-This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
-
-_**/// Note: Typically sounds on a synth are referred to as a "Patch" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'patch/patches/etc' and replace with 'preset/presets/etc' ///**_
-
-AKS1 offers multiple sliding views in order to adjust/program the sound presets. Every preset has a ton of parameters than can be adjusted. There are so many parameter settings for each preset, that we simply couldn't put them all on a single screen. In this section, we will cover the basics, and then later we will dive deeper into the details of each parameter.
+AudioKit Synth One offers multiple sliding views in order to adjust/program the sound presets. Every preset has a ton of parameters than can be adjusted. There are so many parameter settings for each preset, that we simply couldn't put them all on a single screen. In this section, we will cover the basics, and then later we will dive deeper into the details of each parameter.
 
 First things first. When you open AudioKit Synth One for the first time, it will load a patch, and you can start playing right away with the onscreen piano keyboard. 
 
@@ -87,3 +83,11 @@ This knob controls the master volume of a patch.
 Slide up ⬆️ to increase the level (loudness) of a patch.
 
 Slide down ⬇️ to decrease the level (loudness) of a patch.
+
+
+
+--
+
+PAGE NOTES:
+* Typically sounds on a synth are referred to as a "Patch" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'patch/patches/etc' and replace with 'preset/presets/etc'
+* This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
