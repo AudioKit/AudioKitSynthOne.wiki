@@ -7,5 +7,10 @@ You'll need to use a third party DAW like GarageBand (free), BeatMaker 3, Cubasi
 
 The audio can also be sent out to other apps using a tool like AudioBus 3 or AudioShare.
 
-**Why is this free?**
+**Why is it free?**
+
 Because millions of people have access to iPads, but until now, no one has ever made a Professional Grade, Cost-Free, Ad-Free, Open Source music synthesizer before. So, we decided to make history. 
+
+**How can I get involved?**
+
+We're glad you asked. Click here.
