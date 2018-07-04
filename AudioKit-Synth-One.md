@@ -139,7 +139,7 @@ Ryan Francesconi
 
 Ryan McLeod
 
-saintjoe (soundsandgear.com)
+[saintjoe](http://soundsandgear.com)
 
 Sean Costello
 
@@ -158,7 +158,3 @@ Stéphane Peter
 Yaron Karasik
 
 Ze Osorio
-
-
-| git status   | git status     | Yaron Karasik    |
-| git diff     | git diff       | Ze Osorio     |
