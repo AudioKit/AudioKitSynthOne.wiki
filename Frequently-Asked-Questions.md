@@ -6,3 +6,6 @@ You'll need to use a third party DAW like GarageBand (free), BeatMaker 3, Cubasi
 (Link to GarageBand video which shows how to use AKS1 in GarageBand)
 
 The audio can also be sent out to other apps using a tool like AudioBus 3 or AudioShare.
+
+**Why is this free?**
+Because millions of people have access to iPads, but until now, no one has ever made a Professional Grade, Cost-Free, Ad-Free, Open Source music synthesizer before. So, we decided to make history. 
