@@ -1,8 +1,10 @@
 ## 0 [[Introduction]]
 
-0.1 [[Troubleshooting]]
+0.1 Synthesizer Basics
 
 0.2 [[Thank You]]
+
+
 
 ## 1 [[Features]]
 
@@ -27,6 +29,8 @@
 5.3 Accessibility
 
 ## Appendices
+
+[[Troubleshooting]]
 
 FAQ:
 * [[Frequently Asked Questions]]
