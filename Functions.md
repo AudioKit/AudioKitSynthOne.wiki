@@ -17,7 +17,7 @@ This section contains the most commonly used elements of Synth One. These could 
 * **Semitones control dial**: Controls semitone frequency value.
 * **Detune control dial**: Controls the detune value.
 
-**Master Volume** control dial: Controls the main output level of the current performance patch.
+[**Master Volume**](#master_volume) control dial: Controls the main output level of the current performance patch.
 
 **Waveform Animation Window**: Displays an animated waveform of the note(s) being triggered.
 
@@ -60,8 +60,8 @@ This section contains the most commonly used elements of Synth One. These could 
 
 
 --
-
-# Master Volume
+<a name="master_volume"></a>
+## Master Volume
 ![AKSO Master Level](images/masterVolume.jpg)
 
 This knob controls the master volume of a patch.
