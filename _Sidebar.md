@@ -38,3 +38,5 @@ Working with other apps:
 * [[Cubasis]]
 * [[GarageBand]]
 * [[Rozetta]]
+
+* [[Contributors]]
