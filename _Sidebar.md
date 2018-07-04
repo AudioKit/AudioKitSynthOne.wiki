@@ -25,7 +25,7 @@
 
 [[Frequently Asked Questions]]
 
-App Integration
+Working with Other Apps:
 * [[Cubasis]]
 * [[GarageBand]]
 * [[Rozetta]]
