@@ -140,6 +140,7 @@ Ryan Francesconi
 Ryan McLeod
 
 [saintjoe](http://soundsandgear.com)
+<a href="http://soundsandgear.com" target="_blank">saintjoe</a>
 
 Sean Costello
 
