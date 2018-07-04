@@ -17,4 +17,4 @@ Because millions of people have access to iPads, but until now, no one has ever 
 
 **Do you like Pie?**
 
-We Prefer π. 
+We prefer π. But apple pie is very good. 
