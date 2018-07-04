@@ -1,14 +1,16 @@
 This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
 
-_**/// Note: Typically sounds on a synth are referred to as a "Patch" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'patch/patches/etc' and replace with 'preset/presets/etc'**_
+_**/// Note: Typically sounds on a synth are referred to as a "Patch" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'patch/patches/etc' and replace with 'preset/presets/etc' ///**_
 
-AKS1 has multiple views and every sound has a ton of parameters than can be adjusted. There are so many settings for each patch, that we simply couldn't put them all on a single screen.
+AKS1 offers multiple sliding views in order to adjust/program the sound presets. Every preset has a ton of parameters than can be adjusted. There are so many parameter settings for each preset, that we simply couldn't put them all on a single screen. In this section, we will cover the basics, and then later we will dive deeper into the details of each parameter.
 
-When AKS1 launches for the first time, it will load a patch, and you can start playing it right away on the onscreen keyboard. The first thing you might want to do is explore the various sounds that come with the synth. 
+First things first. When you open AudioKit Synth One for the first time, it will load a patch, and you can start playing right away with the onscreen piano keyboard. 
+
+The second thing you may want to do is explore the various sounds that come with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds, and also tagged by Categories that describe a sounds characteristics such as: Arp/Seq, Ploy, Pad, Lead, Bass, Pluck, etc.
 
 **Changing Sounds**
 
-/// Insert image of top nav bar with patch name highlighted ///
+**_/// Insert image of top nav bar with patch name highlighted ///_**
 
 Tap on the Patch (Preset?) name. This opens up Patch Navigator view. Tap it again to close the view.
 
