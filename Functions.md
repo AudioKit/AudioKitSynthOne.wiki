@@ -1,8 +1,8 @@
-This section details all the functions available in AKSO, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
+This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
 
 # Main
 ![AKSO Section: Main](images/mainPanel.jpg)
-This section contains the most commonly used elements of AKSO. These could also be referred to as the "Performance Characteristics" of an AKSO patch. When playing AKSO, these controls can radically effect the overall character of the sound patch being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
+This section contains the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One patch. When playing Synth One, these controls can radically effect the overall character of the sound patch being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
 <img src="images/dco1.png)" height="300">
 
