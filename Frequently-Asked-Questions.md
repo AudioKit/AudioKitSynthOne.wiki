@@ -13,4 +13,4 @@ Because millions of people have access to iPads, but until now, no one has ever 
 
 **How can I get involved?**
 
-We're glad you asked. Click here.
+[We're glad you asked. Click here.](https://github.com/AudioKit/AudioKitSynthOne)
