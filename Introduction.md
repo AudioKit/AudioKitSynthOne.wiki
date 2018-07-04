@@ -1,4 +1,5 @@
 # Hello
+&nbsp;
 
 Thank you for installing AKSO. This innovative synthesizer is the work of hundreds of volunteers and thousands of hours of development. The AKSO music synthesizer is a fun, expressive instrument, which we hope will bring you hours, days, months, and even years of entertainment.
 
