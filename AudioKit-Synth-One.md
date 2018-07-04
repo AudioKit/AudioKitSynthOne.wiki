@@ -27,6 +27,8 @@ Cheez da Producer
 
 Chello Ward
 
+[Damon Law](http://thestark.bandcamp.com)
+
 Daniel Clelland
 
 Dave Gibson
@@ -138,8 +140,6 @@ RUST(i)ck
 Ryan Francesconi
 
 Ryan McLeod
-
-<a href="soundsandgear.com" target="_blank">saintjoe</a>
 
 [saintjoe](http://soundsandgear.com)
 
