@@ -4,7 +4,7 @@ First things first: When you open AudioKit Synth One for the first time, it will
 
 The second thing you may want to do is explore the various sounds that come with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds. Presets are also Categorized by characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
 
-**Exploring Sounds, Navigating Presets**
+## Exploring Sounds, Navigating Presets
 
 **_/// Insert image of top nav bar with Preset name highlighted ///_**
 
