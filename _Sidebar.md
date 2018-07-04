@@ -1,22 +1,22 @@
-## 0 [[Introduction]]
+## 0.0 [[Introduction]]
 
 0.1 [[Troubleshooting]]
 
 0.2 [[Thank You]]
 
-## 1 [[Features]]
+## 1.0 [[Features]]
 
 1.1 [[Functions]]
 
-## 2 Programming
+## 2.0 Programming
 
 2.1 [[Sound Design Tips]]
 
 2.2 [[Filter and LFO Behavior]]
 
-## 3 Performance
-## 4 Recording
-## 5 I/O
+## 3.0 Performance
+## 4.0 Recording
+## 5.0 I/O
 
 5.1 MIDI
 
