@@ -26,6 +26,7 @@
 Working with Other Apps:
 * [[Cubasis]]
 * [[GarageBand]]
+* [[Logic Pro X]]
 * [[Rozetta]]
 
 ## Get Involved
