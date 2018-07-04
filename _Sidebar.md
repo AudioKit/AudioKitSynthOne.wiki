@@ -4,9 +4,7 @@
 
 0.2 [[Thank You]]
 
-## 1 Features
-
-1.0 [[Features]]
+## 1 [[Features]]
 
 1.1 [[Functions]]
 
