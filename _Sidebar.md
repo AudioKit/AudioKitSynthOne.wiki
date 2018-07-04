@@ -1,32 +1,21 @@
 ## [[Introduction]]
-
-Synthesizer Basics
-
-[Share the Love](Thank-You)
-
-
+* Synthesizer Basics
+* [Share the Love](Thank-You)
 
 ## [[Features]]
-
-[[Functions]]
+* [[Functions]]
 
 ## Programming
-
-[[Sound Design Tips]]
-
-[[Filter and LFO Behavior]]
+* [[Sound Design Tips]]
+* [[Filter and LFO Behavior]]
 
 ## Performance
 ## Recording
 ## I/O
-
-MIDI
-
-USB
-
-Bluetooth
-
-Accessibility
+* MIDI
+* USB
+* Bluetooth
+* Accessibility
 
 ## Appendices
 
