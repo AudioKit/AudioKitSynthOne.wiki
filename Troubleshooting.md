@@ -17,6 +17,6 @@ Sometimes AKS1 might sound distorted. Though some patches are intentionally prog
 * Turn the Master Volume dial down slightly.
 * Turn the Noise Amp dial down slightly.
 * Adjust the DCO1 and DCO2 Volumes.
-* Run through the Performance Issue troubleshooting steps above.
+* Run through the **Performance Issues** troubleshooting steps above.
 
 If you are sill having issues with the app, that are not being resolved by these steps, please let us know in the Troubleshooting Forum (Do we have a Forum?), or by contacting us at troubleshooting@AuidioKitSynthOne.com (I'm making things up now).
