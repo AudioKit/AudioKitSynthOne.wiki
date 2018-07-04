@@ -8,6 +8,7 @@
 ## Programming
 * [[Sound Design Tips]]
 * [[Filter and LFO Behavior]]
+* [[Tuning Panel]]
 
 ## Performance
 ## Recording
