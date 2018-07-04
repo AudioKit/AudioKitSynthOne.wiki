@@ -30,3 +30,6 @@ Working with other apps:
 * [[Rozetta]]
 
 [[About AudioKit Synth One]]
+
+## Downloads
+[AudioKit Synth One (iTunes)](https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8)
