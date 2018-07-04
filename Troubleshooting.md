@@ -16,6 +16,7 @@ Sometimes AKS1 might sound distorted. Though some patches are intentionally prog
 * Turn the Volume of the iPad down slightly.
 * Turn the Master Volume dial down slightly.
 * Turn the Noise Amp dial down slightly.
+* Adjust the Bitrate Crusher level, or turn Bitcrush off.
 * Adjust the DCO1 and DCO2 Volumes.
 * Run through the **Performance Issues** troubleshooting steps above.
 
