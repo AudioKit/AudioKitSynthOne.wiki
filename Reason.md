@@ -1,4 +1,4 @@
-It may be possible to use AudioKit Synth One with Propellerheads Reason 10. We have been able to control AKS1 via IDAM (Inter Device Audio + Midi), however at this time the iPad is not showing up as an audio source in Reason. We have opened a support ticket with Propellerheads, and hope to have a solution for this application soon.
+It may be possible to use AudioKit Synth One with Propellerhead's Reason 10. We have been able to control AKS1 via IDAM (Inter Device Audio + Midi), however at this time the iPad is not showing up as an audio source in Reason. We have opened a support ticket with Propellerhead, and hope to have a solution for this application soon.
 
 **Support request sent on 7/4/18:**
 
