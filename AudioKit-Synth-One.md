@@ -1,6 +1,8 @@
-The first completely free & open-source full-featured professional iOS synthesizer app in history. Everyone working on this app volunteered their time to create this awesome app.
+<a href="https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8" style="display:inline-block;overflow:hidden;background:url(https://linkmaker.itunes.apple.com/assets/shared/badges/en-us/appstore-lrg.svg) no-repeat;width:135px;height:40px;background-size:contain;"></a>
 
-Plus, it’s completely open-source. You can use the code to learn how to build your own synth app or modify the app to build the synth of your dreams. This app is a labor of love. 
+The first completely free, open-source, full-featured, professional iOS synthesizer app in history. Everyone working on this app volunteered their time to create this awesome app.
+
+Since AKS1 is completely open-source, you can use the code to learn how to build your own synth app or modify the app to build the synth of your dreams. This app is a labor of love. 
 
 How can you help? Please share with your friends and leave a nice review in the app store.
 
