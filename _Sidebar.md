@@ -19,6 +19,8 @@
 
 ## Appendices
 
+[[About AudioKit Synth One]]
+
 [[Troubleshooting]]
 
 FAQ:
@@ -28,8 +30,6 @@ Working with other apps:
 * [[Cubasis]]
 * [[GarageBand]]
 * [[Rozetta]]
-
-[[About AudioKit Synth One]]
 
 ## Downloads
 [AudioKit Synth One (iTunes)](https://itunes.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?mt=8)
