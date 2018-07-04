@@ -30,13 +30,13 @@
 
 ## Appendices
 
+Thank you:
+* [[Contributors]]
+
 FAQ:
 * [[Frequently Asked Questions]]
 
 Working with other apps:
-
 * [[Cubasis]]
 * [[GarageBand]]
 * [[Rozetta]]
-
-* [[Contributors]]
