@@ -23,4 +23,9 @@ The ultimate free iPad music synthesiser instrument app: Free, fully functional,
 * MIDI Learn on all knobs
 * MIDI Bank (MSB)/Patch Change & Sustain Pedal support
 * Compact app size (under 50mb)
-* FULL SOURCE CODE COMING SOON — Thank you for your patience as we take some time to clean up the code for you.
+
+# Coming Soon
+* Full Source Code
+* Ableton Link
+* AUv3 Plug-in support
+* MPE Midi Support
