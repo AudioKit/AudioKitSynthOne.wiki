@@ -29,5 +29,4 @@ Working with other apps:
 * [[GarageBand]]
 * [[Rozetta]]
 
-About:
-* [[AudioKit Synth One]]
+[[About AudioKit Synth One]]
