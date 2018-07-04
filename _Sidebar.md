@@ -1,6 +1,6 @@
 ## [[Introduction]]
 * Synthesizer Basics
-* [Sharing is Caring](Thank-You)
+* [[Sharing is Caring]]
 
 ## [[Features]]
 * [[Functions]]
