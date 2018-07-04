@@ -6,6 +6,8 @@
 
 ## 1 Features
 
+1.0 [[Features]]
+
 1.1 [[Functions]]
 
 ## 2 Programming
