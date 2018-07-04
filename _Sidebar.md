@@ -2,7 +2,7 @@
 
 0.1 Synthesizer Basics
 
-0.2 Share the Love [Thank You]
+0.2 [Share the Love](Thank-You)
 
 
 
