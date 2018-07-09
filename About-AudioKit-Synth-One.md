@@ -1,4 +1,4 @@
-The first cost-free, ad-free, open-source, full-featured, professional level synthesizer app for iOS in history. Everyone working on this project volunteered their time to create this awesome app. Since AKS1 is completely open-source, you can use the code to learn how to build your own synth app or modify the code to build the synth of your dreams. This app is a labor of love. Pure. Love.
+The first completely free, ad-free, open-source, full-featured, professional level synthesizer app for iOS in history. Everyone working on this project volunteered their time to create this awesome app. Since AKS1 is completely open-source, you can use the code to learn how to build your own synth app or modify the code to build the synth of your dreams. This app is a labor of love. Pure. Love.
 
 If you haven't done so already, please download the app and start twiddling knobs!
 
