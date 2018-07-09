@@ -3,7 +3,7 @@
 * [[Sharing is Caring]]
 
 ## [[Features]]
-* [[Functions]]
+* [[Getting Started]]
 * [[Panels]]
 
 ## Programming
