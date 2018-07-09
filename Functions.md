@@ -23,7 +23,7 @@ To the right of the Bank/Category and Preset lists is the Preset Detail section,
 --
 
 --
-# Main
+# Main / Oscillator View
 ![AKSO Section: Main](images/mainPanel.jpg)
 This section contains the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One Preset. When playing Synth One, these controls can radically effect the overall character of the sound Preset being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
