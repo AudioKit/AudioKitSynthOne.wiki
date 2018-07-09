@@ -4,6 +4,7 @@
 
 ## [[Features]]
 * [[Functions]]
+* [[Panels]]
 
 ## Programming
 * [[Sound Design Tips]]
