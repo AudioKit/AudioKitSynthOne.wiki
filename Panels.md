@@ -1,4 +1,4 @@
-AudioKit Synth One has six edit view panels which allow you to control parameters which control the sound characteristics of each sound preset. This section provides a high level overview of each panel, and then detailed information about each parameter or control in a panel.
+AudioKit Synth One has six edit panels which allow you to alter parameters which control the sound characteristics of each sound preset. This section provides a high level overview of each panel, and then detailed information about each parameter or control in a panel.
 
 <a id="main"></a>
 ## Main (Oscillator) Panel
