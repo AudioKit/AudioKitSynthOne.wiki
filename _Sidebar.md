@@ -6,11 +6,13 @@
 * [[Getting Started]]
 
 **[[Panels]]**
-* [Main](Panels#main)
-* [Main](Panels#main)
-* [Main](Panels#main)
-* [Main](Panels#main)
-* [Main](Panels#main)
+* [MAIN](Panels#main)
+* [FX](Panels#fx)
+* [SEQ](Panels#seq)
+* [TUNE](Panels#tune)
+* [PAD](Panels#pad)
+* [DEV](Panels#dev)
+
 
 ## Programming
 * [[Sound Design Tips]]
