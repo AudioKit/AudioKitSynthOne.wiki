@@ -2,4 +2,4 @@ If you are using AudioKit Synth On for extended periods; playing, recording, pro
 
 If your iPad shuts off (your screen Auto-Locks) while using Synth One, you will need to change this by going to **Settings ➤ Display & Brightness ➤ Auto-Lock** and Tapping on **Never**
 
-If the audio stops playing in Synth One, you may need to change the Synth One Settings by activating the "Always On / Never Sleep" mode. 
+If the audio stops playing in Synth One while you are using it, you may need to activate the "Always On / Never Sleep" toggle in the Synth One Settings Menu. 
