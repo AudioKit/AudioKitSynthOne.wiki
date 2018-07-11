@@ -101,9 +101,9 @@ This PAD adjusts the LFO1 RATE and AMPLITUDE of a preset.
 This PAD adjusts the FILTER RESONANCE and CUTOFF of of a preset.
  
 <a id="dev"></a>
-## DEV (Hidden) PANEL:
+## HACKER PANEL:
 
-This hidden panel was discovered pretty quickly by a few of our early adopters, and though it's got a bunch of knobs to fiddle with we recommend using it with caution since it's main purpose was to tweak settings and balance sound levels out for our presets. In some ways this panel could be called the Advanced Settings panel, though it feels more like an Easter Egg. All the settings in this panel are saved with the other Preset panel settings, so once you commit to a change, it will stick. 
+This hidden Easter Egg/Dev panel was discovered by <[haQ attaQ host Jakob Haq](https://youtu.be/vaiB_sUrVRo)> pretty quickly, and though it's got a bunch of knobs to fiddle with we recommend using it with caution since it's main purpose was to tweak settings and balance sound levels out for our presets. In some ways this panel could be called the Advanced Settings panel, though it feels more like an Easter Egg. All the settings in this panel are saved with the other Preset panel settings, so once you commit to a change, it will stick. 
 
 **Compressors**:
 
