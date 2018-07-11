@@ -5,7 +5,7 @@
 ## [[Features]]
 * [[Getting Started]]
 
-**Panels**
+**[[Panels]]**
 * [Main](#main)
 
 ## Programming
