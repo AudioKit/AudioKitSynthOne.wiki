@@ -8,9 +8,9 @@ _https://en.wikipedia.org/wiki/Synthesizer_
 
 **Recommendations**
 
-AKS1 works best on the latest Apple iPad. AKS1 may experience performance issues on iPads 2012 (3rd generation) and older.
+Synth One works best on the latest Apple iPad. AKS1 may experience performance issues on iPads 2012 (3rd generation) and older.
 
 Though you can play on the onscreen piano, AKS1 performs best when used with an external controller such as the KORG microKEY Air (not an endorsement).
 
-## Editors Note
+## ⚠️ Editors Note
 This manual is a work in progress, so please bear with us as we put into words, what has pretty much been code, algorithms, science, mathematics, and other digital sorcery.
