@@ -100,7 +100,8 @@ This PAD adjusts the LFO1 RATE and AMPLITUDE of a preset.
 
 This PAD adjusts the FILTER RESONANCE and CUTOFF of of a preset.
  
-<a id="dev"></a>**DEV PANEL:**
+<a id="dev"></a>
+## DEV (Hidden) PANEL:
 
 Parameters (saved with presets):
 
