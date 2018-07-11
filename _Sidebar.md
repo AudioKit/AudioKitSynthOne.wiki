@@ -11,7 +11,7 @@
 * [SEQ](Panels#seq)
 * [TUNE](Panels#tune)
 * [PAD](Panels#pad)
-* [DEV](Panels#dev)
+* [HAQ](Panels#haq)
 
 
 ## Programming
