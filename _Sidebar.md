@@ -7,6 +7,10 @@
 
 **[[Panels]]**
 * [Main](Panels#main)
+* [Main](Panels#main)
+* [Main](Panels#main)
+* [Main](Panels#main)
+* [Main](Panels#main)
 
 ## Programming
 * [[Sound Design Tips]]
