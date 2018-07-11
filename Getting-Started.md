@@ -25,7 +25,7 @@ Preset Navigator: At the top center of the screen is the current Preset name, fo
 
 When the Preset Navigation list view is open, you can use your finger to scroll up and down through the list of Presets and tap on a name to load it. You can also Favorite, Edit, Duplicate, or Share each individual Preset  (We'll talk about deleting presets later).
 
-To the left of the Preset list is the Bank/Category list — navigate this list and use it to filter Presets by Bank name, Category, or just tap **All** to show every Preset available to AKS1. The + button here allows you to create your own custom Banks for organizing Presets however you like. 
+To the left of the Preset list is the Bank/Category list — navigate this list and use it to filter Presets by Bank name, Category, or just tap **All** to show every Preset available to Synth One. The + button here allows you to create your own custom Banks for organizing Presets however you like. 
 
 To the right of the Bank/Category and Preset lists is the Preset Detail section, showing Category and Preset Functions. Additional information about the Preset is also shown here, such as performance notes, or who created the Preset.
 
