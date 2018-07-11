@@ -2,6 +2,8 @@
 
 The first time you open AudioKit Synth One, it loads a sound Preset, and you can start playing right away by using the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
 
+**_/// Insert image of top nav bar ///_**
+
 At the very top of Synth One is the Navigation Bar, which offers a few buttons and controls. From left to right the items in the nav bar are:
 
 * **AudioKit Synth One** — More than just a pretty logotype? Maybe…
