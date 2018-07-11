@@ -10,11 +10,11 @@ Share with your friends on and offline.
 
 [Tweet about it…](http://twitter.com)
 
-Hashtag it! #SynthOne #AudioKit #AKS1 #AudioKitSynthOne #FreeSynth #AudioKitPro #OMG #OpenSource #FreeCode… etc.
+Hashtag it! #SynthOne #AudioKit #AudioKitSynthOne #FreeSynth #AudioKitPro #OMG #OpenSource #FreeCode… etc.
 
-Tell other musicians, or better yet, hand your iPad running AKS1 to another musician!  
+Tell other musicians, or better yet, hand your iPad running Synth One to another musician!  
 
-The more people that know about AKS1, the more people we can reach, the more musicians we can enable. We're all in this together. 🙏
+The more people that know about Synth One, the more people we can reach, the more musicians we can enable. We're all in this together. 🙏
 
 ![Thanks from AudioKit](https://i.imgur.com/2hkuhiH.jpg)
 _Image by Brice Beasley_
