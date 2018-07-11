@@ -1,9 +1,9 @@
 ## [[Introduction]]
-* Synthesizer Basics
+* [[Getting Started]]
 * [[Sharing is Caring]]
+* Synthesizer Basics
 
 ## [[Features]]
-* [[Getting Started]]
 
 **[[Panels]]**
 * [MAIN](Panels#main)
