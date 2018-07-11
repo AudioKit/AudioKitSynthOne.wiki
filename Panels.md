@@ -3,7 +3,7 @@ AudioKit Synth One has six edit view panels which allow you to control parameter
 <a id="main"></a>
 ## Main (Oscillator) Panel
 
-This section contains some of the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One Preset. When playing Synth One, these controls can radically effect the overall character of the sound Preset being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
+This panel contains some of the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One Preset. When playing Synth One, these controls can radically effect the overall character of the sound Preset being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
 ![AKSO Section: Main](images/mainPanel.jpg)
 
