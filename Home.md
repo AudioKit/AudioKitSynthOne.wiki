@@ -2,4 +2,4 @@
 
 ![Screenshot](http://audiokitpro.com/images/ak2.gif)
 
-![Performance](AKS1-Performance.jpg)
+![Performance](images/AKS1-Performance.jpg)
