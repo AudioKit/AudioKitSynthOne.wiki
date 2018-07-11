@@ -10,7 +10,7 @@ AKS1 has six edit panels which allow you to control parameters which control the
 
 <a id="pad"></a>**PAD** (Performance):
 
-@aure @analogcode /// Question: Are the performance pads assignable to other settings ala volume, fx, etc? ///
+**_@aure @analogcode /// Question: Are the performance pads assignable to other settings ala volume, fx, etc? ///_**
 
 While the PAD view, there are two onscreen pads which allow you make live performance adjustments to the current sound. These pads are also a quick way to alter your sound on the fly to see which settings sound best to your ear. As you adjust the location of the pad target (the small orange rounded square in each pad) will follow your finger, you can see the adjustment values in the header, and hear the sound changing if you are holding any notes down. You will know the PAD is working as a "hyperspace simulator" animation plays onscreen as you adjust the sound.
 
