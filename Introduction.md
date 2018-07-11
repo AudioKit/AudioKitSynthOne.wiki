@@ -10,7 +10,7 @@ _https://en.wikipedia.org/wiki/Synthesizer_
 
 Synth One works best on the latest Apple iPad and may experience performance issues on iPads 2012 (3rd generation) and older.
 
-Though you can play on the onscreen piano, Synth One performs best when used with an external controller (Such as the KORG microKEY Air — not an endorsement).
+Though you can play on the onscreen piano, Synth One performs best when used with an external controller (Such as the KORG microKEY Air… _not an endorsement_).
 
 ## ⚠️ Editors Note
 This manual is a work in progress, so please bear with us as we put into words, what has pretty much been code, algorithms, science, mathematics, and super-secret digital sorcery.
