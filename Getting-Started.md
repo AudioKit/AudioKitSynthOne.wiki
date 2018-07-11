@@ -11,7 +11,7 @@ At the very top of Synth One is the navigation bar, which offers a few buttons a
 * **AudioKit Synth One** — More than just a pretty logotype? Not really.
 * **Web** — This launches AudioKitPro.com in your browser.
 * **⚂⚃** (Preset Randomizer) — Tap this to randomize the sound Preset. Fun! 
-* Preset Navigator — Use the arrows to navigate though Presets, or tap the Preset name to choose from the list (Tap again to close).
+* **Preset Navigator** — Use the ◀︎ ▶︎ arrows to navigate though Presets, or tap the Preset name to choose from the list (Tap again to close).
 
 ## Exploring Sounds, Navigating Presets
 
