@@ -6,7 +6,7 @@
 * [[Getting Started]]
 
 **[[Panels]]**
-* [Main](#main)
+* [Main](/AudioKitSynthOne/wiki/Panels#main)
 
 ## Programming
 * [[Sound Design Tips]]
