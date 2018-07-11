@@ -5,7 +5,7 @@ Information to be formatted later:
 Tuning Panel will now toggle between 4 states when you tap: 
 1) harmonic approximation, 
 2) pitch (log<sup>2</sup>(frequency)%1), 
-3) cents (1200*log<sup>2</sup>(frequency)), 
+3) cents (1200 x log<sup>2</sup>(frequency)), 
 4) and frequency.
 
 The Synth One tuning library is curated from a panel of microtonalists with nearly 200 collective years of experience. For this first release:
