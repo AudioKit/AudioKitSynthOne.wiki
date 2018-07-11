@@ -12,6 +12,10 @@ At the very top of Synth One is the navigation bar, which offers a few buttons a
 * **Web** — This launches AudioKitPro.com in your browser.
 * **⚂⚃** (Preset Randomizer) — Tap this to randomize the sound Preset. Fun! 
 * **Preset Navigator** — Use the ◀︎ ▶︎ arrows to navigate though Presets, or tap the Preset name to choose from the list (Tap again to close).
+* **Save** Tap this button to save any changes you've made to the current Preset.
+* **Apps** Check out our other FREE app! No ads were harmed in the making of this promo.
+* **Panic** — Don't Panic. This button turns off all notes, MIDI and otherwise.
+* **About** — Get more information about AudioKit Synth One. Watch a Video. Leave a Review. See the Code. Leave a Bug Report! Find the Dev Controls/Easter Egg (Tap on **AudioKit Synth One** at the top).
 
 ## Exploring Sounds, Navigating Presets
 
