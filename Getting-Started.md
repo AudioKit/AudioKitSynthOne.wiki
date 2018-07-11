@@ -1,12 +1,8 @@
 ## First Things First
 
-When you open AudioKit Synth One for the first time, it will load a sound Preset, and you can start playing right away with the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
+The first time you open AudioKit Synth One, it loads a sound Preset, and you can start playing right away by using the onscreen piano keyboard or a connected device such as a bluetooth piano controller. 
 
-The second thing you may want to do is explore the various sounds included with the synth. Each sound is called a Preset, and each Preset is organized into Banks which are collections of sounds. Presets are also Categorized by characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
-
-AudioKit Synth One offers multiple views in order to fully customize sound Presets. Every Preset has dozens of parameters which can be adjusted. There are so many settings for each Preset that they simply wouldn't all fit on a single screen. In this section, we will cover each of the parameter views available in Synth One, and then later we will dive deeper into the finer details of each one.
-
-At the very top of Synth One is the Navigation Bar, which offers a few buttons and controls we should go over first. From left to right the items in the nav bar are:
+At the very top of Synth One is the Navigation Bar, which offers a few buttons and controls. From left to right the items in the nav bar are:
 
 * **AudioKit Synth One** — More than just a pretty logotype? Maybe…
 * **Web** — This button launches [AudioKitPro.com](http://AudioKitPro.com) in your browser.
@@ -16,6 +12,10 @@ At the very top of Synth One is the Navigation Bar, which offers a few buttons a
 * **Apps** Check out our other FREE app! No ads were harmed in the making of this promo.
 * **Panic** — Don't Panic. This button turns off all notes, MIDI and otherwise.
 * **About** — Get more information about AudioKit Synth One. Watch a Video. Leave a Review. See the Code. Leave a Bug Report! Find the Dev Controls/Easter Egg (Tap on **AudioKit Synth One** at the top).
+
+AudioKit Synth One offers multiple panel views in order to fully customize sound Presets. Every Preset has dozens of parameters which can be adjusted. There are so many settings for each Preset that they simply wouldn't all fit on a single screen. For now, we'll just get started with playing around with various Preset sounds. Later on, we will dive deeper into the deep recesses of every knob, dial, slider and event eh *secret sauce* that makes Synth One so very unique.
+
+The second thing you may want to do is explore the various Synth One sounds, called Presets. Each Preset is organized into Banks which are collections of multiple sounds by our Sound Designers, Producers, and also categorized by characteristics such as: Arp/Seq, Poly, Pad, Lead, Bass, Pluck, etc.
 
 ## Exploring Sounds, Navigating Presets
 
@@ -29,8 +29,8 @@ To the left of the Preset list is the Bank/Category list — navigate this list 
 
 To the right of the Bank/Category and Preset lists is the Preset Detail section, showing Category and Preset Functions. Additional information about the Preset is also shown here, such as performance notes, or who created the Preset.
 
---
+As a reminder, just tap the Preset name at the top center of the screen to close the Preset List view.
 
---
+The last thing you might want to know when getting started is how to adjust the volume of Synth One. You can do this with the hardware volume controls of your iPad, or you can tap the Master Volume dial in the main panel, just under the Preset name. Move your finger up to make things louder, and slide down to bring it all down again.
 
---
+That's it for getting started. Have fun, and if you really like AudioKit Synth One, please spread the love!
