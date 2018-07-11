@@ -14,6 +14,8 @@ This section contains some of the most commonly used elements of Synth One. Thes
 * **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls semitone frequency value.
 
+The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to select from, rather it's a dynamic polymorphic waveform slider that allows subtle modification between the available shapes. As you move  horizontally across the shapers, you can hear the delicate differences between them as they blend smoothly together.
+ 
 <img src="images/dco2.png" height="300">
 
 **DCO 2** _(Digitally Controlled Oscillator No. 2)_
@@ -133,4 +135,3 @@ LockDelay: OFF by default: When enabled: Loading a preset will ignore the preset
 PAGE NOTES:
 * Typically sounds on a synth are referred to as a "Preset" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'Preset/Presetes/etc' and replace with 'preset/presets/etc'
 * This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
-
