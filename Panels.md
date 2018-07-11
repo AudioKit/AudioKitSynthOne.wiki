@@ -103,23 +103,33 @@ This PAD adjusts the FILTER RESONANCE and CUTOFF of of a preset.
 <a id="dev"></a>
 ## DEV (Hidden) PANEL:
 
-Parameters (saved with presets):
+This hidden panel was discovered pretty quickly by a few of our early adopters, and though it's got a bunch of knobs to fiddle with we recommend using it with caution since it's main purpose was to tweak settings and balance sound levels out for our presets. In some ways this panel could be called the Advanced Settings panel, though it feels more like an Easter Egg. All the settings in this panel are saved with the other Preset panel settings, so once you commit to a change, it will stick. 
+  
+**Parameters:**
 
-The 3 compressors are 
+The 3 Compressors are: 
 
-1) reverb input compressor, 
-2) compressor on 100% wet reverb output before mixing, 
-3) the final final master compressor (default settings are more like a limiter).  
+1. Reverb Input Compressor, 
+1. Compressor on 100% wet reverb output before mixing, 
+1. Master Compressor (default settings are more like a limiter).  
 
-We've carefully set the defaults to minimize distortion and provide a baseline loudness...note that all the sound designers who created the bundled presets used these default settings.  Users can change these but it can be a rabbit hole.
+We've carefully set the defaults to minimize distortion and provide a baseline loudness… note that all the sound designers who created the bundled presets used these default settings. Users can change these but it can be a rabbit hole.
 
-DelFCut: We have a low-pass butterworth filter on the delay input that tracks the oscillator filter cutoff.  It defaults to 0.75.  If your oscillator cutoff is 10_000HZ the delay input cutoff will be 7_500HZ.  This way the input to the delay will always have a lower cutoff frequency than the oscillator's cutoff frequency.  It gives a beautiful separation between the oscillators and delay.
+**DelFCut**:
 
-DelFRes: Doesn't have an effect because we currently have the resonance of the delay input filter set to 0.
+We have a low-pass butterworth filter on the delay input that tracks the oscillator filter cutoff.  It defaults to 0.75.  If your oscillator cutoff is 10_000HZ the delay input cutoff will be 7_500HZ.  This way the input to the delay will always have a lower cutoff frequency than the oscillator's cutoff frequency.  It gives a beautiful separation between the oscillators and delay.
 
-PreGain is the gain on the input to the final master compressor.
+**DelFRes**:
 
-DSPParamHalftime: Almost all dsp parameters are "smoothed" to reduce artifacts when switching presets, or zippering when consuming UI events.  You can make this a fast or sllloooooowwww smooth with this parameter.
+Doesn't have an effect because we currently have the resonance of the delay input filter set to 0.
+
+**PreGain:**
+
+The gain on the input to the final master compressor.
+
+**DSPParamHalftime:**
+
+Almost all dsp parameters are "smoothed" to reduce artifacts when switching presets, or zippering when consuming UI events.  You can make this a fast or sllloooooowwww smooth with this parameter.
 
 Settings (stored in settings, not saved with presets):
 
