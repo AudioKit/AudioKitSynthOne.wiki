@@ -101,7 +101,7 @@ This PAD adjusts the LFO1 RATE and AMPLITUDE of a preset.
 This PAD adjusts the FILTER RESONANCE and CUTOFF of of a preset.
  
 <a id="haq"></a>
-## HACKER PANEL:
+## Hacker Panel:
 
 This hidden Dev/Easter Egg panel was discovered in a matter of days after initial release, and though it's got a bunch of knobs to fiddle with we recommend using it with caution since it's main purpose was to tweak settings and balance sound levels out for our presets. In some ways this panel could be called the Advanced Settings panel, though it feels more like an Easter Egg. Many settings in this panel are saved with the other Preset panel settings, so once you commit to a change, it will stick. Some settings are Global Overrides and change **every Preset** globally, so **be careful** using those especially.
 
