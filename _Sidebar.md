@@ -4,7 +4,8 @@
 
 ## [[Features]]
 * [[Getting Started]]
-* [[Panels]]
+[[Panels]]
+* [[Panels#main]]
 
 ## Programming
 * [[Sound Design Tips]]
