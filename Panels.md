@@ -104,52 +104,45 @@ This PAD adjusts the FILTER RESONANCE and CUTOFF of of a preset.
 ## DEV (Hidden) PANEL:
 
 This hidden panel was discovered pretty quickly by a few of our early adopters, and though it's got a bunch of knobs to fiddle with we recommend using it with caution since it's main purpose was to tweak settings and balance sound levels out for our presets. In some ways this panel could be called the Advanced Settings panel, though it feels more like an Easter Egg. All the settings in this panel are saved with the other Preset panel settings, so once you commit to a change, it will stick. 
-  
+
 **Parameters:**
 
 The 3 Compressors are: 
 
 1. Reverb Input Compressor
 1. Compressor on 100% wet reverb output before mixing 
-1. Master Compressor (default settings are more like a limiter).  
+1. Master Compressor (default settings are more like a limiter).
 
 We've carefully set the defaults to minimize distortion and provide a baseline loudness… note that all the sound designers who created the bundled presets used these default settings. Users can change these but it can be a rabbit hole.
 
 **DelFCut**:
 
-We have a low-pass butterworth filter on the delay input that tracks the oscillator filter cutoff.  It defaults to 0.75.  If your oscillator cutoff is 10_000HZ the delay input cutoff will be 7_500HZ.  This way the input to the delay will always have a lower cutoff frequency than the oscillator's cutoff frequency.  It gives a beautiful separation between the oscillators and delay.
+We have a low-pass Butterworth filter on the delay input that tracks the oscillator filter cutoff. It defaults to 0.75. If your oscillator cutoff is 10,000HZ the delay input cutoff will be 7,500HZ. This way the input to the delay will always have a lower cutoff frequency than the oscillator's cutoff frequency. It gives a beautiful separation between the oscillators and delay.
 
 **DelFRes**:
 
-Doesn't have an effect because we currently have the resonance of the delay input filter set to 0.
+Doesn't have an effect because we currently have the resonance of the delay input filter set to 0. This setting is reserved for future potential (ab)use.
 
 **PreGain:**
 
-The gain on the input to the final master compressor.
+The input gain for the Master Compressor.
 
 **DSPParamHalftime:**
 
-Almost all dsp parameters are "smoothed" to reduce artifacts when switching presets, or zippering when consuming UI events.  You can make this a fast or sllloooooowwww smooth with this parameter.
+Almost all DSP parameters are "smoothed" to reduce artifacts when switching presets, or zippering when consuming UI events. You can make this a fast or sloooooow smooth with this parameter.
 
 **Settings** (Not saved with Presets):
 
-These are a few variables that we wanted to set apart from the Preset saves in order to control a few Global Parameters and not have to fiddle around with across Presets. Can be useful when you're trying to find a certain sound that you need to have at a certain tempo, or with a Particular Reverb/Delay combo. Flip these switches off when you want the Preset to override these global overrides.
+These are a few variables that we wanted to set apart from the Preset saves in order to control a few Global Parameters and not have to fiddle around while scrubbing through Presets. Can be useful when you're trying to find a certain sound that you need to have Arp/Warble at a particular tempo, or with a specific Reverb/Delay combo. Flip these switches back off when you want the Preset to override these Settings.
 
 **LockArpRate:**
 
-OFF by default.  When enabled: loading a preset will ignore the preset's tempo. This is great for when you want to jam at a constant tempo and blaze through presets. When we add tempo sync (i.e., Ableton Link) we might have to change how this works.
+OFF by default. When enabled: loading a Preset will ignore the Preset's tempo. This is great for when you want to jam at a constant tempo and blaze through Presets. When we add tempo sync (i.e., Ableton Link) we might have to change how this works.
 
 **LockReverb:**
 
-OFF by default. When enabled: Loading a preset will ignore the preset's reverb settings.  We like to use this when we want to record a dry signal.
+OFF by default. When enabled: Loading a Preset will ignore the Preset's Reverb settings. We like to use this when we want to record a dry signal across multiple Presets. Useful for adding effects in your DAW, post-recording.
 
 **LockDelay:**
 
-OFF by default. When enabled: Loading a preset will ignore the preset's delay settings.﻿
-
-
---
-
-PAGE NOTES:
-* Typically sounds on a synth are referred to as a "Preset" in AKS1 they are called "Preset" - May need to check the text for occurrences of 'Preset/Presetes/etc' and replace with 'preset/presets/etc'
-* This section details all the functions available in Synth One, firstly by providing an overview of each section, and then drilling down to each individual feature, providing as much detail as possible.
+OFF by default. When enabled: Loading a Preset will ignore the Preset's Delay settings.﻿ Again, useful for applying delay in you DAW, after you've recorded Synth One.
