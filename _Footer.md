@@ -1,1 +1,3 @@
-### ⚠️ _Content in development, and subject to change violently, randomly, and for often inexplicable reasons._
+### ⚠️ Content in development!
+
+_Subject to change violently, randomly, and for often inexplicable reasons._
