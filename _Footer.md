@@ -1,3 +1,3 @@
 ### ⚠️ Content in development!
 
-_Subject to change violently, randomly, and for often inexplicable reasons._
+_Subject to violent change, radical alteration, random dissociation, and often for inexplicable reasons._
