@@ -109,8 +109,8 @@ This hidden panel was discovered pretty quickly by a few of our early adopters, 
 
 The 3 Compressors are: 
 
-1. Reverb Input Compressor, 
-1. Compressor on 100% wet reverb output before mixing, 
+1. Reverb Input Compressor
+1. Compressor on 100% wet reverb output before mixing 
 1. Master Compressor (default settings are more like a limiter).  
 
 We've carefully set the defaults to minimize distortion and provide a baseline loudness… note that all the sound designers who created the bundled presets used these default settings. Users can change these but it can be a rabbit hole.
@@ -131,13 +131,21 @@ The gain on the input to the final master compressor.
 
 Almost all dsp parameters are "smoothed" to reduce artifacts when switching presets, or zippering when consuming UI events.  You can make this a fast or sllloooooowwww smooth with this parameter.
 
-Settings (stored in settings, not saved with presets):
+**Settings** (Not saved with Presets):
 
-LockArpRate: OFF by default.  When enabled: loading a preset will ignore the preset's tempo.  This is great for when you want to jam at a constant tempo and blaze through presets.  When we add tempo sync (i.e., Ableton Link) we might have to change how this works.
+These are a few variables that we wanted to set apart from the Preset saves in order to control a few Global Parameters and not have to fiddle around with across Presets. Can be useful when you're trying to find a certain sound that you need to have at a certain tempo, or with a Particular Reverb/Delay combo. Flip these switches off when you want the Preset to override these global overrides.
 
-LockReverb: OFF by default: When enabled: Loading a preset will ignore the preset's reverb settings.  I like to use this when I want to record a dry signal.
+**LockArpRate:**
 
-LockDelay: OFF by default: When enabled: Loading a preset will ignore the preset's delay settings.﻿
+OFF by default.  When enabled: loading a preset will ignore the preset's tempo. This is great for when you want to jam at a constant tempo and blaze through presets. When we add tempo sync (i.e., Ableton Link) we might have to change how this works.
+
+**LockReverb:**
+
+OFF by default. When enabled: Loading a preset will ignore the preset's reverb settings.  We like to use this when we want to record a dry signal.
+
+**LockDelay:**
+
+OFF by default. When enabled: Loading a preset will ignore the preset's delay settings.﻿
 
 
 --
