@@ -107,7 +107,7 @@ This hidden panel was discovered pretty quickly by a few of our early adopters, 
 
 **Parameters:**
 
-The 3 Compressors are: 
+Compressors: 
 
 1. Reverb Input Compressor
 1. Compressor on 100% wet reverb output before mixing 
