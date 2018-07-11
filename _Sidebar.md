@@ -20,6 +20,7 @@
 * [[Tuning Panel]]
 
 ## Performance
+* [[Extended Use]]
 ## Recording
 ## I/O
 * MIDI
