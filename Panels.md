@@ -9,6 +9,7 @@ This panel contains some of the most commonly used elements of Synth One. These 
 
 <img src="images/dco1.png" height="300">
 
+
 **DCO 1** _(Digitally Controlled Oscillator No. 1)_
 * **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls note value between -12 and +24 semitones.
@@ -17,12 +18,13 @@ The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to selec
  
 <img src="images/dco2.png" height="300">
 
+
 **DCO 2** _(Digitally Controlled Oscillator No. 2)_
 * **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls note value between -12 and +24 semitones.
 * **Detune control dial**: Controls the note detune value between -4.00 and +4.00Hz. This allows DCO 2 to shift softly in pitch which can create everything from pleasing accidental notes, or wildly disturbing shifts in tonal cadence. Perfect for everything from Jazz to Horror Soundtrack music!
 
-[**Master Volume**](#master_volume) control dial: Controls the main output level of the current performance Preset.
+[**Master Volume**](#master_volume): Controls the main output level of the current performance Preset.
 
 **Waveform Animation Window**: Displays an animated waveform of the note(s) being triggered.
 
