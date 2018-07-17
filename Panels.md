@@ -49,15 +49,15 @@ The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to selec
 **Mix**
 * DCO 1-2
 
-**FM**
-* Amp - Volume of the FM Oscillator. 
+**FM** This FM oscillator implements what is commonly known as a "classic FM oscillator pair," with one carrier oscillator and one modulator oscillator
+* **Amp: **Volume of the FM Oscillator. 
 
-* Mod - From a sound designer point of view, modulation index can often be seen as a sort of brightness control. This is an oversimplification, but I find it helpful to think of it that way. This FM oscillator implements what is known as a classic FM oscillator pair, with one carrier oscillator and one modulator oscillator
+* **Mod:** From a sound designer point of view, modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
 
 ![FM Mod](https://i.imgur.com/wf0Ywl2.png)
 
 
-> ### _ƒ(t)=a(t)sin(2πƒ<sub>c</sub>t+I(t)sin(2πƒ<sub>m</sub>t))_
+> _ƒ(t)=a(t)sin(2πƒ<sub>c</sub>t+I(t)sin(2πƒ<sub>m</sub>t))_
 
 
 **Noise**
