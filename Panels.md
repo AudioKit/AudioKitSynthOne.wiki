@@ -58,7 +58,8 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 * **Amp:** Volume control of the FM Oscillator. 
 * **Mod:** From a sound designer point of view, modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
 
-> **Behind The Scenes:**
+**Behind The Scenes:**
+
 > _ƒ(t)=a(t)sin(2πƒ<sub>c</sub>t+I(t)sin(2πƒ<sub>m</sub>t))_
 
 ![FM Mod](https://i.imgur.com/wf0Ywl2.png)
