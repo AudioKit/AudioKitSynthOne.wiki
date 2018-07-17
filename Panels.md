@@ -76,11 +76,11 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 * **Widen**: Acoustically spreads the stereo effect of the current performance Preset.
 * **Arp/Seq**: On/off control for the note sequencer/arpeggiator.
 * **BPM** (Beats Per Minute): Current tempo for the sequence/arpeggiator. Tap to enter a value, or slide your finger up/down to increase/decrease BPM. ⚠️ _(Feature Request: tap repeatedly to set tempo)_
-* **Down Arrow**: Slows the tempo of the sequencer/arpeggiator down.
-* **Up Arrow**: Speeds the tempo of the sequencer/arpeggiator up.
+* ▲ **Up Arrow**: Speeds the tempo of the sequencer/arpeggiator up.
+* ▼ **Down Arrow**: Slows the tempo of the sequencer/arpeggiator down.
 
+***
 
---
 <a id="master_volume"></a>
 ## Master Volume
 ![AKSO Master Level](images/masterVolume.jpg)
