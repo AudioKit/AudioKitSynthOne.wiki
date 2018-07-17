@@ -53,7 +53,7 @@ The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to selec
 
 **FM** (Oscillator)
 
-This FM oscillator implements what is commonly known as a "classic FM oscillator pair," with one carrier oscillator and one modulator oscillator
+This FM oscillator implements what is commonly known as a "classic FM oscillator pair," with one carrier oscillator and one modulator oscillator.
 
 * **Amp:** Volume control of the FM Oscillator. 
 * **Mod:** From a sound designer point of view, modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
@@ -75,7 +75,7 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 **Global**
 * **Widen**: Acoustically spreads the stereo effect of the current performance Preset.
 * **Arp/Seq**: On/off control for the note sequencer/arpeggiator.
-* **BPM** (Beats Per Minute): Current tempo for the sequence/arpeggiator (tap on the box to set tempo?)
+* **BPM** (Beats Per Minute): Current tempo for the sequence/arpeggiator. Tap to enter a value, or slide your finger up/down to increase/decrease BPM _/// (Feature Request: tap repeatedly to set tempo)_
 * **Down Arrow**: Slows the tempo of the sequencer/arpeggiator down.
 * **Up Arrow**: Speeds the tempo of the sequencer/arpeggiator up.
 
