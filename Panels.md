@@ -66,11 +66,11 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 
 ***
 
-
-
-
 **Noise**
-* Amp
+ 
+* **Amp**: Increases/Decreases the amount of (⚠️ white?) noise added to the current Preset.
+
+***
 
 **Global**
 * **Widen**: Acoustically spreads the stereo effect of the current performance Preset.
