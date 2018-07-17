@@ -56,9 +56,9 @@ The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to selec
 
 ![FM Mod](https://i.imgur.com/wf0Ywl2.png)
 
->
+> &nbsp;
 > ƒ(t)=a(t)sin(2πƒ<sub>c</sub>t+I(t)sin(2πƒ<sub>m</sub>t))
->
+> &nbsp;
 
 **Noise**
 * Amp
