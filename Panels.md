@@ -50,9 +50,10 @@ The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to selec
 * DCO 1-2
 
 **FM** (Oscillator)
-This FM oscillator implements what is commonly known as a "classic FM oscillator pair," with one carrier oscillator and one modulator oscillator
-* **Amp: **Volume of the FM Oscillator. 
 
+This FM oscillator implements what is commonly known as a "classic FM oscillator pair," with one carrier oscillator and one modulator oscillator
+
+* **Amp: **Volume control of the FM Oscillator. 
 * **Mod:** From a sound designer point of view, modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
 
 ![FM Mod](https://i.imgur.com/wf0Ywl2.png)
