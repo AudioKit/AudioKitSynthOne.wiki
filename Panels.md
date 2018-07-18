@@ -138,7 +138,7 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 
 > _ƒ ( t ) = a ( t ) sin (2 π ƒ<sub>c</sub> t + i ( t ) sin ( 2 π ƒ<sub>m</sub> t ) )_
 
-![The FM Modulation Index Equation *(for the super nerds that appreciate elegant equations).*](https://i.imgur.com/wf0Ywl2.png)
+![The FM Modulation Index Equation *(for the super nerds that appreciate elegant equations).*](images/FM-Oscillator-maths.png)
 
 **Noise**
  
