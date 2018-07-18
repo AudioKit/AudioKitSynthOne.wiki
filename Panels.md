@@ -1,55 +1,89 @@
 AudioKit Synth One has six edit panels which allow you to alter parameters which control the sound characteristics of each sound preset. This section provides a high level overview of each panel, and then detailed information about each parameter or control in a panel.
 
 <a id="main"></a>
-## Main (Oscillator) Panel
+## Main Panel
 
 This panel contains some of the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One Preset. When playing Synth One, these controls can radically effect the overall character of the sound Preset being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
 ![AKSO Section: Main](images/mainPanel.jpg)
 
+***
+
+**Oscillators 1 & 2**
+
 <img src="images/dco1.png" height="300">
 
+The **Waveform Type** slider zone of each DCO is not simply 4 wavetable shapes (triangle, wide square, thin square, and saw) to select from, rather it's a dynamic polymorphic waveform slider that allows subtle modification between the available wave shapes. As you move horizontally across the shapes, you can hear the delicate differences between them as they blend smoothly together.
 
 **DCO 1** _(Digitally Controlled Oscillator No. 1)_
-* **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
+* **Waveform Type** (Triangle, Wide Square, Thin Square, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls note value between -12 and +24 semitones.
-
-The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to select from, rather it's a dynamic polymorphic waveform slider that allows subtle modification between the available shapes. As you move  horizontally across the shapers, you can hear the delicate differences between them as they blend smoothly together.
  
 <img src="images/dco2.png" height="300">
 
-
 **DCO 2** _(Digitally Controlled Oscillator No. 2)_
-* **Waveform Type** (Sine, Square, Square 2, Saw): Controls waveform shape/timbre/character.
+* **Waveform Type** (Triangle, Wide Square, Thin Square, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls note value between -12 and +24 semitones.
-* **Detune control dial**: Controls the note detune value between -4.00 and +4.00Hz. This allows DCO 2 to shift softly in pitch which can create everything from pleasing accidental notes, or wildly disturbing shifts in tonal cadence. Perfect for everything from Jazz to Horror Soundtrack music!
+* **Detune control dial**: Controls the note detune value between -4.00 and +4.00 Hz. This allows DCO 2 to shift softly in pitch which can create everything from pleasing accidental notes, or wildly disturbing shifts in tonal cadence. Perfect for everything from Jazz to Horror Soundtrack music!
 
-[**Master Volume**](#master_volume): Controls the main output level of the current performance Preset.
+***
 
-**Waveform Animation Window**: Displays an animated waveform of the note(s) being triggered.
+**Master Volume** control dial: Controls the main output level of the current Preset
+
+Slide up ⬆️ to increase the level of the Preset, up to 200% — Which is 100% louder than most other synthesizers available on the market today.
+
+Slide down ⬇️ to decrease the overall level of the Preset, down to 0% — Completely silent, not sure why you would ever need to do this however, feature was clearly included for completeness.
+
+***
+
+**Waveform Animation Window**: Displays an animated waveform of the note(s) being played. Tap on the window to switch between Line and Fill rendering modes.
+
+***
 
 **Filter**
-* Type (Low Pass, High Pass, Band Pass)
-* Frequency
-* Resonance
+
+Use filters to restrict frequency ranges in presets, similar to using EQ to control specific audio spectrum frequencies to reduce/boost bass, mid, or treble frequencies. In this case, with far more precise control. 
+
+**Type**
+
+* **Low Pass**: This filter type is typically used for fatter, warmer analog-type sounds. Sound frequencies below Frequency cutoff value are allowed to 'pass-through" and frequencies above the cutoff are rejected. 
+* **Band Pass**:  This focused filter is typically used to create sounds that sit squarely in fairly specific sonic spectrum ranges, typically used more for special effects than anything else. Band Pass allows a range of frequencies within (⚠️ ±64 Hz) of the Frequency Cutoff value to pass through while stopping all frequencies above and below this amount.
+
+* **High Pass**: This filter type is typically used from brighter, thinner digital-like sounds. Sound frequencies above Frequency cutoff value are allowed to 'pass-through" and frequencies below the cutoff are rejected. 
+
+**Frequency** dial control: This dial controls the Filter value from 64 Hz to 22050 Hz
+
+**Resonance** dial control: Controls emphasis added through feedback at the cutoff frequency. This often adds a phase-shift effect in presets. 
+
+***
 
 **Glide** control dial: Controls the amount of "glide" (Legato) between notes. This is most noticeable when the Mono and Legato control switches are activated.
 
-**Mono** control switch: This on/off control switches between monophonic (single-note) and polyphonic (multiple notes) modes. Typically mono is used for solo/arpeggiated/sequenced sounds where only one note is played at any given moment. When mono is off, multiple, polyphonic notes and chords are the order of the day.
+***
 
-**Legato** control switch: This on/off switch controls the smoothness of transition between one note and another. When Legato is on and Glide is high, notes will sound like the are "bending" into each other smoothly rather than abruptly. This can be used to simulate a finger slide of a traditional stringed instrument, or even  otherworldy like a theremin.
+**Mono** toggle switch: This on/off control switches between monophonic (single-note) and polyphonic (multiple notes) modes. Typically mono is used for solo/arpeggiated/sequenced sounds where only one note is played at any given moment. When mono is off, multiple, polyphonic notes and chords are the order of the day.
 
-**Sub**
-* Amp
-* -24
-* Square
+**Legato** toggle switch: This on/off switch controls the smoothness of transition between one note and another. When Legato is on and Glide is high, notes will sound like the are "bending" into each other smoothly rather than abruptly. This can be used to simulate a finger slide of a traditional stringed instrument, or even  otherworldy like a theremin.
+
+***
+
+**Sub** (Ocsillator)
+
+This oscillator allows you to control sub-frequency amplification which can add a subtle controlled distortion elements to your overall sound. 
+* **Amp** control dial : The amplification amount which is applied to the Preset. The 
+* **-24** toggle switch: When on, this toggle lowers the sub frequencies 24 semitones (2 octaves).
+* **Square**  toggle switch: When activated, this introduces an additional square wave to the sound, often introducing additional high frequency brightness to the tone. 
+
+***
 
 **Volume**
-* DCO1
-* DCO2
+* **DCO1**: Controls the overall volume of oscillator 1.
+* **DCO2**: Controls the overall volume of oscillator 2.
+
+***
 
 **Mix**
-* DCO 1-2
+* **DCO 1-2**: Controls the mix ratio between Volume DCO1 and DCO 2
 
 ***
 
@@ -57,14 +91,14 @@ The **Waveform Type** zone of each DCO is not simply 4 wavetable shapes to selec
 
 This FM oscillator implements what is commonly known as a "classic FM oscillator pair," with one carrier oscillator and one modulator oscillator.
 
-* **Amp:** Volume control of the FM Oscillator. 
-* **Mod:** From a sound designer point of view, modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
+* **Amp:** control dial: Controls the overall level of the FM Oscillator. 
+* **Mod:** control dial: From a sound designer point of view, Modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
 
 **Behind The Scenes:**
 
-> _ƒ(t)=a(t)sin(2πƒ<sub>c</sub>t+I(t)sin(2πƒ<sub>m</sub>t))_
+> _ƒ ( t ) = a ( t ) sin (2 π ƒ<sub>c</sub> t + i ( t ) sin ( 2 π ƒ<sub>m</sub> t ) )_
 
-![FM Mod](https://i.imgur.com/wf0Ywl2.png)
+![The FM Modulation Index Equation](https://i.imgur.com/wf0Ywl2.png)
 
 ***
 
