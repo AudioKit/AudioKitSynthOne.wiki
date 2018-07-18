@@ -121,8 +121,8 @@ This oscillator allows you to control sub-frequency amplification which can add 
 
 *(DCO)* **Volume** *(and Mix)*
 
-![Main Panel: DCO Volume/Mix Control](images/AKS1-Volume.jpg)
-*Main Panel: DCO Volume/Mix Control*
+![Main Panel: DCO Volume/Mix](images/AKS1-Volume.jpg)
+*Main Panel: DCO Volume/Mix*
 
 * **DCO1** control dial: Adjusts the overall volume of oscillator 1.
 * **DCO2** control dial: Adjusts the overall volume of oscillator 2.
@@ -146,7 +146,8 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 
 > _ƒ ( t ) = a ( t ) sin (2 π ƒ<sub>c</sub> t + i ( t ) sin ( 2 π ƒ<sub>m</sub> t ) )_
 
-![The FM Modulation Index Equation *(for the super nerds that appreciate elegant equations).*](images/FM-Oscillator-maths.png)
+![The FM Modulation Index Equation (for the super nerds that appreciate elegant equations).](images/FM-Oscillator-maths.png)
+<br />*FM Modulation Index Equation (for the super nerds that appreciate elegant equations).*
 
 **Noise**
  
