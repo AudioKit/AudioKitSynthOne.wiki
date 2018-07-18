@@ -34,8 +34,6 @@ The **Waveform Type** slider zone of each DCO is not simply 4 wavetable shapes (
 
 <img src="images/dco1.png" height="200">
 
-AudioKit Synth One Panel: Main: DCO 1 / DCO 2
-
 **DCO 1** _(Digitally Controlled Oscillator No. 1)_
 * **Waveform Type** (Triangle, Wide Square, Thin Square, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls note value between -12 and +24 semitones.
