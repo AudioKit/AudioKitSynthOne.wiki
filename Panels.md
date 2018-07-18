@@ -110,8 +110,8 @@ This section isn't labeled, but it's where you control note behavior/performance
 
 This oscillator allows you to control sub-frequency amplification which can add controlled distortion elements to your overall sound. This is all subjective of course, and the effects you achieve might be subtle. (See what we did there?)
 
-![Main Panel: Sub Oscillator Control](images/AKS1-Sub.jpg)
-<br />*Main Panel: Sub Oscillator Control*
+![Main Panel: Sub Oscillator](images/AKS1-Sub.jpg)
+<br />*Main Panel: Sub Oscillator*
 
 * **Amp** control dial : This dial controls the amount of amplification which is applied to the Preset.
 * **-24** toggle switch: When on, this toggle lowers the sub frequencies 24 semitones (2 octaves).
