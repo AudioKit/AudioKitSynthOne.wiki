@@ -108,14 +108,14 @@ This section isn't labeled, but it's where you control note behavior/performance
 
 **Sub** (Ocsillator)
 
-This oscillator allows you to control sub-frequency amplification which can add controlled distortion elements to your overall sound. This is all subjective of course, and the effects you achieve might be subtle. (See what we did there?)
+This oscillator adds a pure sine or square wave either -12 or -24 semitones below the notes. This is all subjective of course, and the effects you achieve might be subtle. (See what we did there?)
 
 ![Main Panel: Sub Oscillator](images/AKS1-Sub.jpg)
 <br />*Main Panel: Sub Oscillator*
 
-* **Amp** control dial : This dial controls the amount of amplification which is applied to the Preset.
-* **-24** toggle switch: When on, this toggle lowers the sub frequencies 24 semitones (2 octaves).
-* **Square**  toggle switch: When activated, this introduces an additional square wave to the sound, often introducing additional high frequency brightness to the tone. 
+* **Amp** control dial : This dial controls the amount of amplification of the sub oscillator
+* **-24** toggle switch: When on, this toggle lowers the sub frequencies from the default -12 semitones to -24 semitones (2 octaves).
+* **Square**  toggle switch: When activated, this toggles the default sine wave to a square wave, often introducing additional high frequency brightness to the tone. 
 
 ***
 
