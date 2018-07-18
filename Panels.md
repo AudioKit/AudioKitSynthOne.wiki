@@ -1,25 +1,46 @@
-AudioKit Synth One has six edit panels which allow you to alter parameters which control the sound characteristics of each sound preset. This section provides a high level overview of each panel, and then detailed information about each parameter or control in a panel.
+AudioKit Synth One has six editor Panels which allow you to alter the parameters which control the sound characteristics of each Preset. This section provides a high level overview of each Panel, and detailed information about each parameter or control.
+
+**Editing Parameters**
+
+Most controls are adjusted by pressing on an onscreen object like a dial, button, or slider and moving your finger up ⬆️ or down ⬇️. A few controls are adjusted by sliding left ⬅️ or right ➡️. Others are simple on/off toggle switches. For the most part these should be intuitive. You may also attached external equipment such as MIDI or Bluetooth Keyboards or other control surface devices. You can "train"" these to manipulate Synth One parameters as well. Experiment to find our what works best for you.
+
+**Synth One Panels:**
+
+* **Main** (Oscillator Settings)
+* **FX** (Effects Settings)
+* **SEQ** (Sequencer / Arpeggiator Settings)
+* **TUNE** (Tuning Settings)
+* **PAD** (Performance Touch Pads)
+* **HAQ** (Developer "Hacker" Settings)
+
+To navigate amongst Panels use the Panel Navigator to the right of each Panel. If you want to show two Panels at once, tap the **Hide** button to the upper right of the piano keyboard.
+
+![*Panel Navigator*](images/AKS1-Panel-Navigator.jpg)
 
 <a id="main"></a>
 ## Main Panel
 
 This panel contains some of the most commonly used elements of Synth One. These could also be referred to as the "Performance Characteristics" of a Synth One Preset. When playing Synth One, these controls can radically effect the overall character of the sound Preset being used. For example, adjusting the Frequency Dial (which is also often modified by the MOD slider), often modifies a sound between a high frequency/tinny/sharp sound, to a fatter/rounder/bass-like one.
 
-![AKSO Section: Main](images/mainPanel.jpg)
+![*Main Panel*](images/AKS1-main.jpg)
 
 ***
 
 **Oscillators 1 & 2**
 
-<img src="images/dco1.png" height="300">
+![*Main Panel: DCO 1 / DCO 2*](images/AKS1-DCO1.jpg)
 
 The **Waveform Type** slider zone of each DCO is not simply 4 wavetable shapes (triangle, wide square, thin square, and saw) to select from, rather it's a dynamic polymorphic waveform slider that allows subtle modification between the available wave shapes. As you move horizontally across the shapes, you can hear the delicate differences between them as they blend smoothly together.
+
+<img src="images/dco1.png" height="200">
+
+AudioKit Synth One Panel: Main: DCO 1 / DCO 2
 
 **DCO 1** _(Digitally Controlled Oscillator No. 1)_
 * **Waveform Type** (Triangle, Wide Square, Thin Square, Saw): Controls waveform shape/timbre/character.
 * **Semitones control dial**: Controls note value between -12 and +24 semitones.
  
-<img src="images/dco2.png" height="300">
+<img src="images/dco2.png" height="200">
 
 **DCO 2** _(Digitally Controlled Oscillator No. 2)_
 * **Waveform Type** (Triangle, Wide Square, Thin Square, Saw): Controls waveform shape/timbre/character.
@@ -30,13 +51,19 @@ The **Waveform Type** slider zone of each DCO is not simply 4 wavetable shapes (
 
 **Master Volume** control dial: Controls the main output level of the current Preset
 
+![*Main Panel: Master Volume*](images/AKS1-Master-Volume.jpg)
+
 Slide up ⬆️ to increase the level of the Preset, up to 200% — Which is 100% louder than most other synthesizers available on the market today.
 
 Slide down ⬇️ to decrease the overall level of the Preset, down to 0% — Completely silent, not sure why you would ever need to do this however, feature was clearly included for completeness.
 
 ***
 
-**Waveform Animation Window**: Displays an animated waveform of the note(s) being played. Tap on the window to switch between Line and Fill rendering modes.
+**Waveform Animation Window**
+
+Displays an animated waveform of the note(s) being played. Tap on the window to switch between Line and Fill rendering modes.
+
+![*Main Panel: Waveform Animation Window*](images/AKS1-Waveform-Animation-Window.jpg)
 
 ***
 
@@ -44,7 +71,11 @@ Slide down ⬇️ to decrease the overall level of the Preset, down to 0% — Co
 
 Use filters to restrict frequency ranges in presets, similar to using EQ to control specific audio spectrum frequencies to reduce/boost bass, mid, or treble frequencies. In this case, with far more precise control. 
 
+![*Main Panel: Master Volume*](images/AKS1-Filter.jpg)
+
 **Type**
+
+Tap to the right of the **Filter ▸** *(Where it says **Low Pass** in the above image)* to cycle between the 3 filter types.
 
 * **Low Pass**: This filter type is typically used for fatter, warmer analog-type sounds. Sound frequencies below Frequency cutoff value are allowed to 'pass-through" and frequencies above the cutoff are rejected. 
 * **Band Pass**:  This focused filter is typically used to create sounds that sit squarely in fairly specific sonic spectrum ranges, typically used more for special effects than anything else. Band Pass allows a range of frequencies within (⚠️ ±64 Hz) of the Frequency Cutoff value to pass through while stopping all frequencies above and below this amount.
@@ -56,10 +87,13 @@ Use filters to restrict frequency ranges in presets, similar to using EQ to cont
 **Resonance** dial control: Controls emphasis added through feedback at the cutoff frequency. This often adds a phase-shift effect in presets. 
 
 ***
+**Note Control**
 
-**Glide** control dial: Controls the amount of "glide" (Legato) between notes. This is most noticeable when the Mono and Legato control switches are activated.
+This section isn't labeled, but it's where you control note behavior/performance features of your keyboard.
 
-***
+![*Main Panel: Note Control*](images/AKS1-GLIDE.jpg)
+
+**Glide** control dial: Controls the amount of "glide" (Legato) between notes. This is most noticeable when the Mono and Legato control switches are activated. Slide up and down to change the value of this parameter.
 
 **Mono** toggle switch: This on/off control switches between monophonic (single-note) and polyphonic (multiple notes) modes. Typically mono is used for solo/arpeggiated/sequenced sounds where only one note is played at any given moment. When mono is off, multiple, polyphonic notes and chords are the order of the day.
 
@@ -69,27 +103,33 @@ Use filters to restrict frequency ranges in presets, similar to using EQ to cont
 
 **Sub** (Ocsillator)
 
-This oscillator allows you to control sub-frequency amplification which can add a subtle controlled distortion elements to your overall sound. 
+This oscillator allows you to control sub-frequency amplification which can add controlled distortion elements to your overall sound. This is all subjective of course, and the effects you achieve might be subtle. (See what we did there?)
+
+![*Main Panel: Sub Oscillator Control*](images/AKS1-Sub.jpg)
+
 * **Amp** control dial : The amplification amount which is applied to the Preset. The 
 * **-24** toggle switch: When on, this toggle lowers the sub frequencies 24 semitones (2 octaves).
 * **Square**  toggle switch: When activated, this introduces an additional square wave to the sound, often introducing additional high frequency brightness to the tone. 
 
 ***
 
-**Volume**
-* **DCO1**: Controls the overall volume of oscillator 1.
-* **DCO2**: Controls the overall volume of oscillator 2.
+*(DCO)* **Volume** *(and Mix)*
 
-***
+![*Main Panel: DCO Volume/Mix Control*](images/AKS1-Volume.jpg)
+
+* **DCO1** control dial: Adjusts the overall volume of oscillator 1.
+* **DCO2** control dial: Adjusts the overall volume of oscillator 2.
 
 **Mix**
-* **DCO 1-2**: Controls the mix ratio between Volume DCO1 and DCO 2
+* **DCO 1-2** control dial: The mix ratio between Volume DCO1 and DCO 2 is controlled here.
 
 ***
 
 **FM** (Oscillator)
 
 This FM oscillator implements what is commonly known as a "classic FM oscillator pair," with one carrier oscillator and one modulator oscillator.
+
+![*Main Panel: FM Oscillator*](images/AKS1-FM.jpg)
 
 * **Amp:** control dial: Controls the overall level of the FM Oscillator. 
 * **Mod:** control dial: From a sound designer point of view, Modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
@@ -98,35 +138,37 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 
 > _ƒ ( t ) = a ( t ) sin (2 π ƒ<sub>c</sub> t + i ( t ) sin ( 2 π ƒ<sub>m</sub> t ) )_
 
-![The FM Modulation Index Equation](https://i.imgur.com/wf0Ywl2.png)
-
-***
+![The FM Modulation Index Equation *(for the super nerds that appreciate elegant equations).*](https://i.imgur.com/wf0Ywl2.png)
 
 **Noise**
  
-* **Amp**: Increases/Decreases the amount of (⚠️ white?) noise added to the current Preset.
+* **Amp** control dial: Increases/Decreases the amount of (⚠️ white/pink/grey/FM?) noise added to the current Preset.
 
 ***
 
 **Global**
-* **Widen**: Acoustically spreads the stereo effect of the current performance Preset.
-* **Arp/Seq**: On/off control for the note sequencer/arpeggiator.
-* **BPM** (Beats Per Minute): Current tempo for the sequence/arpeggiator. Tap to enter a value, or slide your finger up/down to increase/decrease BPM. ⚠️ _(Feature Request: tap repeatedly to set tempo)_
+
+![*Main Panel: Global*](images/AKS1-Global.jpg)
+
+* **Widen** toggle switch: Tap here for digital sorcery! Acoustically spreads the stereo effect of the current Preset.
+* **Arp/Seq** toggle switch: This button activates the note sequencer/arpeggiator SEQ Panel.
+* **BPM** (Beats Per Minute): The tempo for the sequence/arpeggiator. Press and slide up and down to increase/decrease BPM or use the control arrows below. _(⚠️ Feature Request: tap repeatedly to set tempo)_
 * ▲ **Up Arrow**: Speeds the tempo of the sequencer/arpeggiator up.
 * ▼ **Down Arrow**: Slows the tempo of the sequencer/arpeggiator down.
 
 ***
+…
 
-<a id="master_volume"></a>
-## Master Volume
-![AKSO Master Level](images/masterVolume.jpg)
+…
 
-This knob controls the master volume of a Preset.
+…
 
-Slide up ⬆️ to increase the level (loudness) of a Preset.
+⚠️ Everything below here is scratch pad work PLEASE IGNORE.
+…
 
-Slide down ⬇️ to decrease the level (loudness) of a Preset.
+…
 
+…
 
 
 
