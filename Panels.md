@@ -2,7 +2,7 @@ AudioKit Synth One has six editor Panels which allow you to alter the parameters
 
 **Editing Parameters**
 
-Most controls are adjusted by pressing on an onscreen object like a dial, button, or slider and moving your finger up ⬆️ or down ⬇️. A few controls are adjusted by sliding left ⬅️ or right ➡️. Others are simple on/off toggle switches. For the most part these should be intuitive. You may also attached external equipment such as MIDI or Bluetooth Keyboards or other control surface devices. You can "train"" these to manipulate Synth One parameters as well. Experiment to find our what works best for you.
+Most controls are adjusted by pressing on an onscreen object like a dial, button, or slider and moving your finger up ⬆️ or down ⬇️. A few controls are adjusted by sliding left ⬅️ or right ➡️. Others are simple on/off toggle switches. For the most part these should be intuitive. You may also attached external equipment such as MIDI or Bluetooth Keyboards or other control surface devices. You can "train" these to manipulate Synth One parameters as well. Experiment to find our what works best for you.
 
 **Synth One Panels:**
 
