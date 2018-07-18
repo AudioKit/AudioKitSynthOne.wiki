@@ -140,7 +140,7 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 <br />*Main Panel: FM Oscillator*
 
 * **Amp:** control dial: Controls the overall level of the FM Oscillator. 
-* **Mod:** control dial: From a sound designer point of view, Modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
+* **Mod:** control dial: Modulation amount (also known as the modulation index). When Mod is 0, the output is just the carrier's sine wave. As the modulation index is turned up, higher-order harmonics are generated and emphasized, resulting in a richer, brighter waveform. From a sound designer point of view, Modulation index can often be seen as a sort of brightness control. This is an oversimplification, but it may be helpful to think of it that way.
 
 **Behind The Scenes:**
 
