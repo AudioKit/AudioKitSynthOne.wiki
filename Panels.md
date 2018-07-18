@@ -105,7 +105,7 @@ This oscillator allows you to control sub-frequency amplification which can add 
 
 ![*Main Panel: Sub Oscillator Control*](images/AKS1-Sub.jpg)
 
-* **Amp** control dial : The amplification amount which is applied to the Preset. The 
+* **Amp** control dial : This dial controls the amount of amplification which is applied to the Preset.
 * **-24** toggle switch: When on, this toggle lowers the sub frequencies 24 semitones (2 octaves).
 * **Square**  toggle switch: When activated, this introduces an additional square wave to the sound, often introducing additional high frequency brightness to the tone. 
 
