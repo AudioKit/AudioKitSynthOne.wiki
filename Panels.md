@@ -151,7 +151,7 @@ This FM oscillator implements what is commonly known as a "classic FM oscillator
 
 **Noise**
  
-* **Amp** control dial: Increases/Decreases the amount of (⚠️ white/pink/grey/FM?) noise added to the current Preset.
+* **Amp** control dial: Increases/Decreases the amount of white noise added to the current Preset.
 
 ***
 
