@@ -15,7 +15,8 @@ Most controls are adjusted by pressing on an onscreen object like a dial, button
 
 To navigate amongst Panels use the Panel Navigator to the right of each Panel. If you want to show two Panels at once, tap the **Hide** button to the upper right of the piano keyboard.
 
-![**Panel Navigator**](images/AKS1-Panel-Navigator.jpg)
+![Panel Navigator](images/AKS1-Panel-Navigator.jpg)
+<br />*Panel Navigator*
 
 <a id="main"></a>
 ## Main Panel
