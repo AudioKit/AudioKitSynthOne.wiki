@@ -74,7 +74,7 @@ Displays an animated waveform of the note(s) being played. Tap on the window to 
 Use filters to restrict frequency ranges in presets, similar to using EQ to control specific audio spectrum frequencies to reduce/boost bass, mid, or treble frequencies. In this case, with far more precise control. 
 
 ![Main Panel: Master Volume](images/AKS1-Filter.jpg)
-<br //>*Main Panel: Master Volume*
+<br />*Main Panel: Master Volume*
 
 **Type**
 
