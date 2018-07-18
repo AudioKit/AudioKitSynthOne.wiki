@@ -73,14 +73,15 @@ Displays an animated waveform of the note(s) being played. Tap on the window to 
 
 Use filters to restrict frequency ranges in presets, similar to using EQ to control specific audio spectrum frequencies to reduce/boost bass, mid, or treble frequencies. In this case, with far more precise control. 
 
-![Main Panel: Master Volume](images/AKS1-Filter.jpg)
-<br />*Main Panel: Master Volume*
+![Main Panel: Filter](images/AKS1-Filter.jpg)
+<br />*Main Panel: Filter*
 
 **Type**
 
 Tap to the right of the **Filter ▸** *(Where it says **Low Pass** in the above image)* to cycle between the 3 filter types.
 
 * **Low Pass**: This filter type is typically used for fatter, warmer analog-type sounds. Sound frequencies below Frequency cutoff value are allowed to 'pass-through" and frequencies above the cutoff are rejected. 
+
 * **Band Pass**:  This focused filter is typically used to create sounds that sit squarely in fairly specific sonic spectrum ranges, typically used more for special effects than anything else. Band Pass allows a range of frequencies within (⚠️ ±64 Hz) of the Frequency Cutoff value to pass through while stopping all frequencies above and below this amount.
 
 * **High Pass**: This filter type is typically used from brighter, thinner digital-like sounds. Sound frequencies above Frequency cutoff value are allowed to 'pass-through" and frequencies below the cutoff are rejected. 
